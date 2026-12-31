@@ -8405,7 +8405,13 @@ function paint(d){ if(!d)return; LAST=d; paintIntl(d); var ok=d.bank&&d.branch&&
  if(d.branch)$('lyb-branch').textContent=clean(d.branch,80);
  if(d.acct)$('lyb-acct').textContent=clean(d.acct,40);
  $('lyb-soon').hidden=!!ok; $('ly-bank').hidden=!ok; }
-fetch('bank.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null}).then(paint).catch(function(){});
+var L=[['name','שם המוטב'],['acct','מספר חשבון'],['acct','חשבון'],['bank','בנק'],['branch','סניף'],['iban','IBAN'],['swift','SWIFT / BIC'],['swift','SWIFT'],['name_en','Beneficiary'],['addr_en','Bank address'],['bank_en','Bank']];
+function parse(t){var o={},want=null;function put(k,v){if(v&&!o[k]&&(k!=='iban'||/^[A-Z]{2}\s*\d/i.test(v)))o[k]=v}String(t).replace(/[\u200e\u200f\u202a-\u202e\u2066-\u2069\ufeff]/g,'').split(/\r?\n/).forEach(function(l){l=l.replace(/\u00a0/g,' ').trim().replace(/\s*(?:העתקה|הועתק|לא הועתק)$/,'');if(!l)return;
+ var i,k,r;for(i=0;i<L.length;i++){if(l.replace(/\s*:$/,'').toLowerCase()===L[i][1].toLowerCase()){want=L[i][0];return}}
+ var lab=L.some(function(x){return l.toLowerCase().indexOf(x[1].toLowerCase()+':')===0});if(want&&!lab){put(want,l);want=null;return}want=null;
+ for(i=0;i<L.length;i++){k=L[i][1];if(l.slice(0,k.length).toLowerCase()===k.toLowerCase()&&/[\s:]/.test(l.charAt(k.length))){r=l.slice(k.length).replace(/^[\s:]+/,'');put(L[i][0],r);return}}});
+ return o}
+fetch('bank.txt',{cache:'no-cache'}).then(function(r){return r.ok?r.text():''}).then(function(t){paint(parse(t))}).catch(function(){});
 $('lyb-intl-btn').onclick=function(){var o=$('lyb-intl').hidden;$('lyb-intl').hidden=!o;this.setAttribute('aria-expanded',o?'true':'false')};
 })();</script>
 <style id="eliran-1230">
