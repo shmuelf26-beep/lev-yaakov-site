@@ -2,12 +2,18 @@
 
 <html dir="rtl" lang="he">
 <head>
-<meta charset="utf-8"/>
+<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ulAZnHke3PyvikBsMHgxChcLog3VwRd/LU7/BWfsRLw=' 'sha256-GmJDtWELsIiuiGor4RmLVm0jBo8xiFMLC+4oq1fMLnE=' 'sha256-QCEbSE5Rl54b5QqkHo4NOPeIw/uhhIxFNZCgh8a8rxk='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'none'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin">
+<script id="sec-js">(function(){if(window.top!==window.self)document.addEventListener('click',function(e){e.preventDefault();e.stopImmediatePropagation();try{window.top.location.href=window.self.location.href}catch(x){}},true);
+var F={r:function(){toggleReq(this)},c:function(){catCloseFrom(this)},k:function(){toggleCat(this.parentNode)},g:function(){toggleGapCard(this)},d:function(){toggleDetail(this.getAttribute('data-oa'))},x:function(){if(window.opener){window.close();return false}},o:function(){var b=document.querySelector('#gap-1 .gap-body'),c=document.querySelector('#gap-1 .gap-chev');if(b)b.classList.remove('collapsed');if(c)c.classList.remove('open')}};
+function bind(n){if(n.nodeType!==1)return;var a=n.querySelectorAll('[data-oc]'),i;for(i=0;i<a.length;i++)a[i].onclick=F[a[i].getAttribute('data-oc')];if(n.hasAttribute('data-oc'))n.onclick=F[n.getAttribute('data-oc')]}
+new MutationObserver(function(l){l.forEach(function(m){for(var i=0;i<m.addedNodes.length;i++)bind(m.addedNodes[i])})}).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener('DOMContentLoaded',function(){bind(document.documentElement)})})();</script>
+
 <meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>רשימת העמותות המלאה · לב יעקב</title><link rel="canonical" href="https://shmuelf26-beep.github.io/lev-yaakov-site/amutot.html"><link rel="icon" type="image/png" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&family=Rubik:wght@600;700;800&display=swap" rel="stylesheet"><style>
+<link href="fonts/fonts.css" rel="stylesheet"><style>
 :root{--navy:#0f3f68;--navy2:#0c2c48;--navy3:#0a2236;--blue:#2f7bc4;--sky:#e7f3fc;--gold:#c9a24a;--gold2:#e2b95d;--cream:#f6efe6;--cream2:#ecdfc9;--ink:#16232f;--ink2:#4a6178;--r:16px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -60,7 +66,7 @@ footer a{color:var(--gold2)}
 @media (max-width:600px){header{padding:30px 16px 26px}header h1{font-size:1.6rem}.orgs-grid{grid-template-columns:1fr;padding:12px}main{padding:20px 10px 50px}.toc-grid{grid-template-columns:1fr 1fr}.toc-chip{font-size:.88rem;padding:8px 10px}.cat-title{font-size:1.15rem}.cat-header{padding:14px 16px}.ly-top{padding:8px 12px}.ly-top .brand{font-size:1rem}}
 </style>
 </head>
-<body><div class="ly-top" id="top"><span class="brand">לב <b>יעקב</b> · רשימת העמותות המלאה</span><a href="index.html" onclick="if(window.opener){window.close();return false}">↩ חזרה לאתר</a></div>
+<body><div class="ly-top" id="top"><span class="brand">לב <b>יעקב</b> · רשימת העמותות המלאה</span><a href="index.html" data-oc="x">↩ חזרה לאתר</a></div>
 <header>
 <h1>עמותות לחולי סרטן בישראל</h1>
 <p>רשימה מקיפה לפי תחומי מענה — אותה עמותה עשויה להופיע במספר קטגוריות</p>
@@ -104,82 +110,82 @@ footer a{color:var(--gold2)}
 <div class="org-detail">מרכזי תמיכה בגבעתיים, ירושלים, עפולה, באר שבע וחיפה. קבוצות תמיכה לחולים, לבני זוג, לזוגות, לצעירים (20–30). הנחיית פסיכולוגים קליניים ועובדים סוציאליים.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אין תנאי סף כלכלי או רפואי שפורסם. ההרשמה נעשית בשיחה עם עובדת סוציאלית: יש להתקשר למחלקת שיקום ותמיכה בטל' 03-5721678, או לסניף האזורי (ירושלים 02-6233599, באר שבע 08-9333517, חיפה/צפון 04-8511715), ולבקש שיבוץ לקבוצה המתאימה.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אין תנאי סף כלכלי או רפואי שפורסם. ההרשמה נעשית בשיחה עם עובדת סוציאלית: יש להתקשר למחלקת שיקום ותמיכה בטל' 03-5721678, או לסניף האזורי (ירושלים 02-6233599, באר שבע 08-9333517, חיפה/צפון 04-8511715), ולבקש שיבוץ לקבוצה המתאימה.</div></div>
 <div class="org-card">
 <div class="org-name">בית נתן — מרכז תמיכה ירושלים</div>
 <div class="org-detail">קבוצות תמיכה לנשים שאובחנו לאחרונה, לנשים בטיפולים, לחולות עם גרורות, ולזוגות. 10 מפגשים שבועיים בכל קבוצה.</div>
 <span class="age-tag">נשים בוגרות</span>
-<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסם קריטריון זכאות רשמי. פונים בטלפון 02-644-6052 או דרך אתר beitnatan.com לבירור הקבוצה המתאימה (המרכז מוכר בעיקר לקהל דתי/חרדי, אך פתוח לפניות נוספות).</div></div>
+<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסם קריטריון זכאות רשמי. פונים בטלפון 02-644-6052 או דרך אתר beitnatan.com לבירור הקבוצה המתאימה (המרכז מוכר בעיקר לקהל דתי/חרדי, אך פתוח לפניות נוספות).</div></div>
 <div class="org-card">
 <div class="org-name">אחת מתשע</div>
 <div class="org-detail">קבוצות תמיכה לנשים מחלימות, לדוברות רוסית, לזוגות ולנשים פנויות. הנחיית פסיכולוגים, עובדות סוציאליות, ריפוי באומנות וביבליותרפיה.</div>
 <span class="specific-tag">סרטן השד</span>
 <span class="age-tag">נשים</span>
-<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל אישה שאובחנה עם סרטן השד ולבני משפחתה. נרשמים בטל' 03-6021717 או דרך האתר onein9.org.il. לתשומת לב: חלק מהמסלולים (כמו טיפול פסיכולוגי פרטני) כרוכים בתשלום סמלי של עד כ-150 ₪ למפגש, לא כל השירותים חינם.</div></div>
+<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל אישה שאובחנה עם סרטן השד ולבני משפחתה. נרשמים בטל' 03-6021717 או דרך האתר onein9.org.il. לתשומת לב: חלק מהמסלולים (כמו טיפול פסיכולוגי פרטני) כרוכים בתשלום סמלי של עד כ-150 ₪ למפגש, לא כל השירותים חינם.</div></div>
 <div class="org-card">
 <div class="org-name">הדדי — המרכז למתמודדת עם סרטן השד</div>
 <div class="org-detail">בית פתוח בירושלים לנשים חולות וגם לבני זוגן, ילדיהן ובני משפחה נוספים. תמיכה נפשית וחברתית, מענה לצרכים רגשיים.</div>
 <span class="specific-tag">סרטן השד</span>
 <span class="free-tag">ללא מטרות רווח</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר תיאור מפורש של תנאי קבלה. הבית פתוח לנשים עם סרטן השד ובני משפחתן, בעיקר באזור ירושלים. יצירת קשר: טל' 072-2432333 או מייל hadadi.israel@gmail.com.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר תיאור מפורש של תנאי קבלה. הבית פתוח לנשים עם סרטן השד ובני משפחתן, בעיקר באזור ירושלים. יצירת קשר: טל' 072-2432333 או מייל hadadi.israel@gmail.com.</div></div>
 <div class="org-card">
 <div class="org-name">גישה לחיים (Life's Door)</div>
 <div class="org-detail">תוכניות, סדנאות וליווי רגשי-קיומי למתמודדים עם מחלה קשה ואובדן, ולבני משפחותיהם — הזרוע הישראלית של הארגון הבין-לאומי Life's Door שהקימו פרופ' בנימין קורן ודבורה קורן ב-2004. פועל בירושלים, השרון, זכרון יעקב והצפון.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://lifesdoor.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לחולים ובני משפחה במצבי חולי קשה ואובדן, הפעילות מתקיימת באזורים: ירושלים והסביבה, השרון, זכרון יעקב והצפון. פנייה למרכז התמיכה הראשי: רח' תל חי 14 ירושלים, טל' 02-6310803, או דרך טופס יצירת קשר באתר lifesdoor.org (משרד ישראל: טל' 1-599-550066).</div></div>
+<a class="org-link" href="https://lifesdoor.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לחולים ובני משפחה במצבי חולי קשה ואובדן, הפעילות מתקיימת באזורים: ירושלים והסביבה, השרון, זכרון יעקב והצפון. פנייה למרכז התמיכה הראשי: רח' תל חי 14 ירושלים, טל' 02-6310803, או דרך טופס יצירת קשר באתר lifesdoor.org (משרד ישראל: טל' 1-599-550066).</div></div>
 <div class="org-card">
 <div class="org-name">עזר מציון — בית אורנית</div>
 <div class="org-detail">טיפולים רגשיים ותמיכה משפחתית כחלק מהמעטפת ההוליסטית לחולי סרטן — כולל סדנת אמנות טיפולית קבועה בבית אורנית, תוכנית "TLC" לאמהות חולות (עזרה בבית ובטיפול בילדים כשאמא חולה), ותוכנית "מכל הלב" — ביקורים, מסיבות ונופשי משפחה מלווים רפואית לילדים במחלה כרונית/קשה.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">חלק ממעטפת הסיוע הכללית של בית אורנית לחולי סרטן ומשפחותיהם. לא פורסם קריטריון כלכלי נפרד. פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div>
+<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">חלק ממעטפת הסיוע הכללית של בית אורנית לחולי סרטן ומשפחותיהם. לא פורסם קריטריון כלכלי נפרד. פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div>
 <div class="org-card">
 <div class="org-name">זכרון מנחם</div>
 <div class="org-detail">תמיכה נפשית ורגשית לילדים, נוער וצעירים חולי סרטן ולהוריהם. חיזוק חוסן נפשי ותשוקת חיים לצד הטיפול הרפואי.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים, נוער וצעירים (0–25) עם מחלה המטו-אונקולוגית ולהוריהם. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים, נוער וצעירים (0–25) עם מחלה המטו-אונקולוגית ולהוריהם. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים</div>
 <div class="org-detail">מערך תמיכה נפשית וסוציאלית בילד החולה ובמשפחתו. גני חלומות צמודי בתי חולים לרצף חינוכי-חברתי.</div>
 <span class="age-tag">ילדים ומשפחות</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל משפחה עם ילד חולה סרטן, ללא הבדל דת/מין/לאום/יכולת כלכלית. ההתחברות בד"כ דרך רכזי/ות התמיכה של העמותה הנמצאים בבתי החולים במחלקות האונקולוגיה לילדים, או דרך אתר gdolim.org.il.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל משפחה עם ילד חולה סרטן, ללא הבדל דת/מין/לאום/יכולת כלכלית. ההתחברות בד"כ דרך רכזי/ות התמיכה של העמותה הנמצאים בבתי החולים במחלקות האונקולוגיה לילדים, או דרך אתר gdolim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">יד תמר</div>
 <div class="org-detail">מעטפת הוליסטית שלמה לחולי סרטן ומשפחותיהם. תמיכה, מידע, כלים לניהול התקופה הקשה.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://yadtamar.org.il/he/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לחולים אונקולוגיים בכל גיל, מגזר ודת, מכל הארץ. הדרך המומלצת: טופס פנייה מקוון באתר yadtamar.org.il (כפתור "צור קשר"), טלפון או וואטסאפ למוקד. לאחר הפנייה מתבצע "הליך קליטה" שבו נבדקים הצרכים והיכולות של המשפחה כדי לקבוע את היקף הסיוע המדויק.</div></div>
+<a class="org-link" href="https://yadtamar.org.il/he/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לחולים אונקולוגיים בכל גיל, מגזר ודת, מכל הארץ. הדרך המומלצת: טופס פנייה מקוון באתר yadtamar.org.il (כפתור "צור קשר"), טלפון או וואטסאפ למוקד. לאחר הפנייה מתבצע "הליך קליטה" שבו נבדקים הצרכים והיכולות של המשפחה כדי לקבוע את היקף הסיוע המדויק.</div></div>
 <div class="org-card">
 <div class="org-name">בית אידי מעגן — באר שבע</div>
 <div class="org-detail">מרכז תמיכה קהילתי לחולי סרטן ומשפחותיהם באזור הדרום. תמיכה רגשית, קבוצות תמיכה, פעילויות פנאי. בשיתוף עיריית ב"ש, האגודה ואוניברסיטת בן גוריון.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.maagan-center.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לתושבי אזור הדרום/הנגב; כל הפעילויות ללא תשלום. פנייה למרכז: הר בקע 13 שכונת רמות, באר שבע, טל' 08-6490802.</div></div>
+<a class="org-link" href="https://www.maagan-center.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לתושבי אזור הדרום/הנגב; כל הפעילויות ללא תשלום. פנייה למרכז: הר בקע 13 שכונת רמות, באר שבע, טל' 08-6490802.</div></div>
 <div class="org-card">
 <div class="org-name">תכנית שחר</div>
 <div class="org-detail">שבעה ימי תמיכה והעצמה מרוכזים בהרי ירושלים למחלימים מסרטן. סדנאות בריאות ונפש, תכניות ייחודיות למחלימים צעירים (25–35).</div>
 <span class="age-tag">מחלימים</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%AA%D7%9B%D7%A0%D7%99%D7%AA%20%D7%A9%D7%97%D7%A8%20%D7%9E%D7%97%D7%9C%D7%99%D7%9E%D7%99%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי פעיל או תהליך הרשמה מפורש בחיפוש. מומלץ לפנות ישירות (ראו קישור החיפוש) כדי לברר את התנאים, העלות והמועדים המדויקים לפני ההרשמה.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%AA%D7%9B%D7%A0%D7%99%D7%AA%20%D7%A9%D7%97%D7%A8%20%D7%9E%D7%97%D7%9C%D7%99%D7%9E%D7%99%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי פעיל או תהליך הרשמה מפורש בחיפוש. מומלץ לפנות ישירות (ראו קישור החיפוש) כדי לברר את התנאים, העלות והמועדים המדויקים לפני ההרשמה.</div></div>
 <div class="org-card">
 <div class="org-name">מרכז אדמא</div>
 <div class="org-detail">"חלונות" — סדנאות מגוונות לתמיכה והעצמה למתמודדים עם מחלות קשות ובני משפחותיהם. "מסע" — קורסים שבועיים. גם ליווי ותמיכה רגשית פרטנית וקבוצות תמיכה טיפוליות.</div>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://he.adma.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד בעיקר לחברה הערבית באזור הצפון, עם התאמה שפתית ותרבותית. פנייה והרשמה דרך אתר he.adma.org.il.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד בעיקר לחברה הערבית באזור הצפון, עם התאמה שפתית ותרבותית. פנייה והרשמה דרך אתר he.adma.org.il.</div></div><div class="org-card">
 <div class="org-name">תעצומות לפוגשים את הסרטן</div>
 <div class="org-detail">ליווי אישי אינטגרטיבי המשלב חמישה עוגנים: תודעה, תזונה, תנועה, תמיכה ותקווה. מפגש היכרות חד-פעמי, מעטפת של 4 מפגשים, וליווי חודשי של 8 מפגשים — עם מטפלים מקצועיים.</div>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://www.google.com/search?q=תעצומות+עמותה+פוגשים+את+הסרטן" rel="noopener noreferrer" target="_blank">🔗 חפש בגוגל</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">קיים תהליך "בחינת התאמה לתכנית" אך לא פורסם קריטריון סף מדויק. פנייה: טל' 055-9193106 או office@taatzumot.com.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">קיים תהליך "בחינת התאמה לתכנית" אך לא פורסם קריטריון סף מדויק. פנייה: טל' 055-9193106 או office@taatzumot.com.</div></div><div class="org-card">
 <div class="org-name">בית יורי שטרן — מרכז לרפואה משלימה</div>
 <div class="org-detail">טיפולי רפואה משלימה חינם לחולי סרטן ובני משפחותיהם: עיסוי, שיאצו, רפלקסולוגיה, דיקור, ריפוי במגע והדמיה מודרכת — להקלה על תופעות הלוואי ולשיפור איכות החיים. גם קבוצות תמיכה וסדנאות. סניפים בירושלים והרצליה, ופעילות קבועה במחלקות האונקולוגיה, ההמטולוגיה וההמטו-אונקולוגיה בבית החולים שערי צדק.</div>
 <span class="free-tag">חינם בבתי חולים</span>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://yurishtern.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">בבית החולים שערי צדק: הטיפולים ניתנים ללא תשלום דרך צוות המתנדבים של העמותה במחלקות האשפוז יומי אונקולוגיה, המטולוגיה, המטו-אונקולוגיה ילדים (וילף) — יש לברר מול הצוות המטפל בזמן הטיפול. בקהילה: מרפאות בירושלים (רח' עמק רפאים 6, טל' 077-5181021) ובהרצליה (קניון ארנה, טל' 051-5368833) בתשלום סמלי בלבד. פתוח לכל חולה סרטן ובני משפחתו, ללא הבדל דת, גזע, מין או מעמד.</div></div><div class="org-card">
+<a class="org-link" href="https://yurishtern.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">בבית החולים שערי צדק: הטיפולים ניתנים ללא תשלום דרך צוות המתנדבים של העמותה במחלקות האשפוז יומי אונקולוגיה, המטולוגיה, המטו-אונקולוגיה ילדים (וילף) — יש לברר מול הצוות המטפל בזמן הטיפול. בקהילה: מרפאות בירושלים (רח' עמק רפאים 6, טל' 077-5181021) ובהרצליה (קניון ארנה, טל' 051-5368833) בתשלום סמלי בלבד. פתוח לכל חולה סרטן ובני משפחתו, ללא הבדל דת, גזע, מין או מעמד.</div></div><div class="org-card">
 <div class="org-name">ידי אור — פסיכותרפיה בעלות מסובסדת</div>
 <div class="org-detail">טיפול פסיכותרפי עם עובדים סוציאליים קליניים, פסיכולוגים, פסיכותרפיסטים ומטפלים באמנות — בקליניקות ברחבי הארץ או בזום.</div>
 <span class="specific-tag">250–300 ₪ לטיפול</span>
 <a class="org-link" href="https://www.yedeior.org/psychotherapy" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">עלות: 250 ₪ לטיפול לעשרת הטיפולים הראשונים, 300 ₪ לטיפול החל מהטיפול ה-11. הרשמה והתאמת מטפל/ת דרך אתר העמותה yedeior.org.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">עלות: 250 ₪ לטיפול לעשרת הטיפולים הראשונים, 300 ₪ לטיפול החל מהטיפול ה-11. הרשמה והתאמת מטפל/ת דרך אתר העמותה yedeior.org.</div></div></div>
 </section>
 <!-- 2. סיוע כלכלי -->
 <section class="category" id="fin">
@@ -195,68 +201,68 @@ footer a{color:var(--gold2)}
 <div class="org-name">האגודה למלחמה בסרטן — קרן סיוע</div>
 <div class="org-detail">סיוע כלכלי חד-פעמי מותאם אישית לפונים עם קושי פסיכו-סוציאלי ומצוקה כלכלית בשנה הראשונה מהאבחון. גם מימון טיפול רגשי פרטי לפי קריטריונים.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סיוע כלכלי חד-פעמי ניתן רק בשנה הראשונה מהאבחון, למקרים סוציו-אקונומיים "מורכבים וקשים" בלבד (לא לכל פונה). לא ניתן להגיש בקשה עצמאית - יש לפנות אך ורק דרך העובדת הסוציאלית במחלקה האונקולוגית בה מטופלים. זמן המתנה לתשובה: עד כ-4 שבועות. מימון טיפול רגשי (עד 12 מפגשים) ניתן רק אם אין מענה מתאים בקופת החולים/ביטוח פרטי.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סיוע כלכלי חד-פעמי ניתן רק בשנה הראשונה מהאבחון, למקרים סוציו-אקונומיים "מורכבים וקשים" בלבד (לא לכל פונה). לא ניתן להגיש בקשה עצמאית - יש לפנות אך ורק דרך העובדת הסוציאלית במחלקה האונקולוגית בה מטופלים. זמן המתנה לתשובה: עד כ-4 שבועות. מימון טיפול רגשי (עד 12 מפגשים) ניתן רק אם אין מענה מתאים בקופת החולים/ביטוח פרטי.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים — קרן בריאות</div>
 <div class="org-detail">גיוס מימון לתרופות וטיפולים ייחודיים מחוץ לסל הבריאות, כולל טיפולים ניסיוניים בארץ ובחו"ל. פעילות מול הכנסת לקידום חקיקה מיטיבה.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסם קריטריון סף מדויק (כמו סכום/אבחנה) - כל בקשה נבדקת לגופה. פנייה: דרך רכז/ת התמיכה בבית החולים, או אתר gdolim.org.il.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסם קריטריון סף מדויק (כמו סכום/אבחנה) - כל בקשה נבדקת לגופה. פנייה: דרך רכז/ת התמיכה בבית החולים, או אתר gdolim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">אחת מתשע</div>
 <div class="org-detail">סיוע ברכישת תרופות מצילות חיים שאינן בסל. הכוונה לוועדה להחזר מע"מ ממשרד האוצר על תרופות יקרות.</div>
 <span class="specific-tag">סרטן השד</span>
-<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סיוע ברכישת תרופות שאינן בסל הבריאות, לפי בדיקת מצב פרטנית. פנייה: טל' 03-6021717.</div></div>
+<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סיוע ברכישת תרופות שאינן בסל הבריאות, לפי בדיקת מצב פרטנית. פנייה: טל' 03-6021717.</div></div>
 <div class="org-card">
 <div class="org-name">עמותת חיים</div>
 <div class="org-detail">סיוע כלכלי למשפחות ילדים חולי סרטן, מימון ציוד רפואי ועזרים.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.hayim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נציגות העמותה נוכחת פיזית בכל המחלקות האונקולוגיות לילדים בישראל (שניידר, שיבא, הדסה עין כרם, שערי צדק ועוד) - הדרך המעשית לקבל סיוע היא לפנות לנציגת העמותה במחלקה בה הילד מטופל. אתר hayim.org.il.</div></div>
+<a class="org-link" href="https://www.hayim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נציגות העמותה נוכחת פיזית בכל המחלקות האונקולוגיות לילדים בישראל (שניידר, שיבא, הדסה עין כרם, שערי צדק ועוד) - הדרך המעשית לקבל סיוע היא לפנות לנציגת העמותה במחלקה בה הילד מטופל. אתר hayim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">לתת תקווה</div>
 <div class="org-detail">סיוע כלכלי ונפשי למשפחות ילדים המתמודדים עם מחלות קשות.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פועלת בבתי חולים ברחבי הארץ באמצעות מתנדבים הנוכחים במחלקות ומאתרים את צורכי המשפחות ישירות. טלפון סניף ראשי: 077-9863279, או טופס באתר latettikva.co.il.</div></div>
+<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פועלת בבתי חולים ברחבי הארץ באמצעות מתנדבים הנוכחים במחלקות ומאתרים את צורכי המשפחות ישירות. טלפון סניף ראשי: 077-9863279, או טופס באתר latettikva.co.il.</div></div>
 <div class="org-card">
 <div class="org-name">להושיט יד</div>
 <div class="org-detail">סיוע כלכלי מקיף לילדים חולי סרטן ומשפחותיהם ברחבי הארץ.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פועלת בכל בתי החולים בפריסה ארצית באמצעות מתנדבים במחלקות. טלפון: 03-9090882. אין תנאי סף כלכלי מפורסם - כל מקרה נבדק לגופו.</div></div>
+<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פועלת בכל בתי החולים בפריסה ארצית באמצעות מתנדבים במחלקות. טלפון: 03-9090882. אין תנאי סף כלכלי מפורסם - כל מקרה נבדק לגופו.</div></div>
 <div class="org-card">
 <div class="org-name">עמותת לימונדה ישראל</div>
 <div class="org-detail">סיוע כלכלי ייחודי לחולות סרטן שד הנמצאות במשבר כלכלי.</div>
 <span class="specific-tag">סרטן השד</span>
 <span class="age-tag">נשים</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%A2%D7%9E%D7%95%D7%AA%D7%AA%20%D7%9C%D7%99%D7%9E%D7%95%D7%A0%D7%93%D7%94%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תנאי סף מדויקים (לפי אתר העמותה): (1) אזרחות ישראלית, (2) אבחון בשנה האחרונה - חריג: מטופלות בשלב 4 שעדיין בטיפולים יכולות לקבל סיוע גם אחרי יותר משנה, (3) יכולת להוכיח מצוקה כלכלית. מענק אחד בלבד לכל מטופלת (אלא אם המחלה חזרה ויש מחזור טיפול נוסף). איך פונים: אך ורק דרך העובד/ת הסוציאלי/ת בבית החולים/קופת החולים - אם אינם מכירים את הקרן, יש לבקש מהם ליצור קשר במייל apps@lemonadefund.org לקבלת טופס בקשה.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%A2%D7%9E%D7%95%D7%AA%D7%AA%20%D7%9C%D7%99%D7%9E%D7%95%D7%A0%D7%93%D7%94%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תנאי סף מדויקים (לפי אתר העמותה): (1) אזרחות ישראלית, (2) אבחון בשנה האחרונה - חריג: מטופלות בשלב 4 שעדיין בטיפולים יכולות לקבל סיוע גם אחרי יותר משנה, (3) יכולת להוכיח מצוקה כלכלית. מענק אחד בלבד לכל מטופלת (אלא אם המחלה חזרה ויש מחזור טיפול נוסף). איך פונים: אך ורק דרך העובד/ת הסוציאלי/ת בבית החולים/קופת החולים - אם אינם מכירים את הקרן, יש לבקש מהם ליצור קשר במייל apps@lemonadefund.org לקבלת טופס בקשה.</div></div>
 <div class="org-card">
 <div class="org-name">עמותת זיכרון מנחם</div>
 <div class="org-detail">מענקים כספיים לפאות לילדים וסיוע בציוד. תמיכה כלכלית כחלק מהמעטפת הכוללת.</div>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 <div class="org-card">
 <div class="org-name">דרכי מרים — מימון עזרה בניקיון הבית</div>
 <div class="org-detail">סיוע כספי במימון עוזרת ניקיון לבית, למשפחות עם מעל 5 ילדים ועם צורך כלכלי מוכח. שירות שונה מהסעות העמותה (ראו קטגוריית הסעות).</div>
 <span class="age-tag">משפחות מעל 5 ילדים</span>
 <a class="org-link" href="https://darcheimiriam.org.il" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<a class="org-link" href="darchei-miriam-form.pdf" download="דרכי מרים - טופס בקשה לסיוע.pdf" target="_blank">📄 טופס בקשה לסיוע (PDF)</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד רק למשפחות עם יותר מ-5 ילדים ועם צורך כלכלי. ניתן להוריד את טופס הבקשה ישירות כאן (מצורף גם למייל), למלא ולשלוח בפקס 02-5325639 או במייל info@darcheimiriam.org.il. בירורים: 077-414-7777.</div></div><div class="org-card">
+<a class="org-link" href="darchei-miriam-form.pdf" download="דרכי מרים - טופס בקשה לסיוע.pdf" target="_blank" rel="noopener">📄 טופס בקשה לסיוע (PDF)</a>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד רק למשפחות עם יותר מ-5 ילדים ועם צורך כלכלי. ניתן להוריד את טופס הבקשה ישירות כאן (מצורף גם למייל), למלא ולשלוח בפקס 02-5325639 או במייל info@darcheimiriam.org.il. בירורים: 077-414-7777.</div></div><div class="org-card">
 <div class="org-name">RCCS</div>
 <div class="org-detail">ייעוץ רפואי מול רופאים בארה"ב לחולים המחפשים חוות דעת נוספת או טיפול מעבר לים, וסיוע כספי במימון טיפולים באמצעות קרנות.</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=RCCS+ייעוץ+רפואי+ארהב+סיוע+כספי+חולי+סרטן" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו — מומלץ לברר פרטי התקשרות מדויקים מול הצוות הסוציאלי בבית החולים, ולוודא את זהות הארגון לפני מסירת פרטים אישיים.</div></div><div class="org-card">
+<a class="org-link-google org-link" href="https://www.google.com/search?q=RCCS+ייעוץ+רפואי+ארהב+סיוע+כספי+חולי+סרטן" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו — מומלץ לברר פרטי התקשרות מדויקים מול הצוות הסוציאלי בבית החולים, ולוודא את זהות הארגון לפני מסירת פרטים אישיים.</div></div><div class="org-card">
 <div class="org-name">עמותת שניר</div>
 <div class="org-detail">סיוע כספי לצרכים בסיסיים (שכר דירה, ארנונה, חשמל), חלוקת סלי מזון, וייעוץ מקצועי חינם בתחומי משפט, כלכלה, רפואה והנדסה לאוכלוסיות במצוקה.</div>
-<a class="org-link" href="https://www.snir-il.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הפעילות משתנה מעת לעת, וכוללת גם חלוקת ציוד לימודי לכיתות א' ושיפוצי דיור למשפחות נזקקות. לבקשת סיוע יש לפנות בוואטסאפ/טלפון בלבד: 051-5325521 — כתובת המייל באתר אינה מיועדת לפניות סיוע.</div></div><div class="org-card">
+<a class="org-link" href="https://www.snir-il.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הפעילות משתנה מעת לעת, וכוללת גם חלוקת ציוד לימודי לכיתות א' ושיפוצי דיור למשפחות נזקקות. לבקשת סיוע יש לפנות בוואטסאפ/טלפון בלבד: 051-5325521 — כתובת המייל באתר אינה מיועדת לפניות סיוע.</div></div><div class="org-card">
 <div class="org-name">בעזרי</div>
 <div class="org-detail">סיוע כספי למשפחות במצוקה.</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=בעזרי+עמותה+סיוע+כספי" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית: 02-5007100.</div></div><div class="org-card">
+<a class="org-link-google org-link" href="https://www.google.com/search?q=בעזרי+עמותה+סיוע+כספי" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית: 02-5007100.</div></div><div class="org-card">
 <div class="org-name">רשימת קרנות ועמותות נוספות לסיוע כספי</div>
 <div class="org-detail">ריכוז (של גורם פרטי, לא ממשלתי) של קרנות ועמותות נוספות שיכולות לסייע כלכלית — לדוגמה ורייטי ישראל, חברים לרפואה, עזרא למרפא, פעמונים, קרן ידידים להלוואות ללא ריבית, קרן מלכי, ותוכניות סיוע של משרד הרווחה.</div>
-<a class="org-link" href="https://www.gal-kal.co.il/2022/12/25/רשימת-קרנות-ועמותות-המעניקות-סיוע-כספי-2/" rel="noopener noreferrer" target="_blank">🔗 לרשימה המלאה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זהו ריכוז שנערך על ידי גורם פרטי ולא כל הפרטים בו בהכרח מעודכנים — יש לבדוק כל קרן/עמותה ברשימה בנפרד מול האתר הרשמי שלה.</div></div><div class="org-card">
+<a class="org-link" href="https://www.gal-kal.co.il/2022/12/25/רשימת-קרנות-ועמותות-המעניקות-סיוע-כספי-2/" rel="noopener noreferrer" target="_blank">🔗 לרשימה המלאה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זהו ריכוז שנערך על ידי גורם פרטי ולא כל הפרטים בו בהכרח מעודכנים — יש לבדוק כל קרן/עמותה ברשימה בנפרד מול האתר הרשמי שלה.</div></div><div class="org-card">
 <div class="org-name">דרכי מרים — סיוע כספי לחולים</div>
 <div class="org-detail">מענקים כספיים לחולים ולמשפחותיהם — כולל תמיכה חודשית למשפחות עם ילדים מאושפזים במחלקות ילדים, ומענקים לקראת חגים למשפחות חולים.</div>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://darcheimiriam.org.il/%d7%97%d7%9c%d7%95%d7%a7%d7%aa-%d7%9b%d7%a1%d7%a3-%d7%9c%d7%97%d7%95%d7%9c%d7%99%d7%9d/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<a class="org-link" href="darchei-miriam-form.pdf" download="דרכי מרים - טופס בקשה לסיוע.pdf" target="_blank">📄 טופס בקשה לסיוע (PDF)</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לפי טופס הבקשה: מיועד לחולי סרטן, חולים במחלות קשות, ומשפחות במצוקה. יש לצרף מסמכים תומכים (צילום ת"ז, מסמך רפואי). שליחה בפקס 02-5325639 או במייל info@darcheimiriam.org.il. בירורים: 077-414-7777.</div></div></div>
+<a class="org-link" href="darchei-miriam-form.pdf" download="דרכי מרים - טופס בקשה לסיוע.pdf" target="_blank" rel="noopener">📄 טופס בקשה לסיוע (PDF)</a>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לפי טופס הבקשה: מיועד לחולי סרטן, חולים במחלות קשות, ומשפחות במצוקה. יש לצרף מסמכים תומכים (צילום ת"ז, מסמך רפואי). שליחה בפקס 02-5325639 או במייל info@darcheimiriam.org.il. בירורים: 077-414-7777.</div></div></div>
 </section>
 <!-- 10. מידע וזכויות -->
 <section class="category" id="info">
@@ -273,68 +279,68 @@ footer a{color:var(--gold2)}
 <div class="org-detail">ייעוץ משפטי (בהתנדבות) בענייני מס הנובעים מהמחלה. הכוונה לוועדות רפואיות בביטוח הלאומי ולקרנות סיוע. מידע שיטתי על זכויות.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ייעוץ בהתנדבות, ללא תשלום. מומלץ לפנות לעובדת הסוציאלית במרכז הרפואי בו מטופלים (שירותי "מחלקה ראשונה" או "יד מכוונת" של ביטוח לאומי), או ישירות למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ייעוץ בהתנדבות, ללא תשלום. מומלץ לפנות לעובדת הסוציאלית במרכז הרפואי בו מטופלים (שירותי "מחלקה ראשונה" או "יד מכוונת" של ביטוח לאומי), או ישירות למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">בית אידי מעגן</div>
 <div class="org-detail">שירות סוציאלי: מידע על זכויות, דרכי מיצוין, כלים להתמודדות לחולי סרטן ומשפחותיהם בדרום.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.maagan-center.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז: טל' 08-6490802.</div></div>
+<a class="org-link" href="https://www.maagan-center.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז: טל' 08-6490802.</div></div>
 <div class="org-card">
 <div class="org-name">יד תמר</div>
 <div class="org-detail">סיוע במיצוי זכויות לחולי סרטן ולמשפחותיהם. מידע, כלים ורשת בטחון לניהול התקופה.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://yadtamar.org.il/he/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">טופס פנייה מקוון באתר yadtamar.org.il, ולאחר מכן הליך קליטה לבדיקת הצרכים המדויקים.</div></div>
+<a class="org-link" href="https://yadtamar.org.il/he/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">טופס פנייה מקוון באתר yadtamar.org.il, ולאחר מכן הליך קליטה לבדיקת הצרכים המדויקים.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים</div>
 <div class="org-detail">מיצוי זכויות לילדים חולי סרטן ומשפחותיהם. פעילות מול הכנסת לחקיקה: חינוך, בריאות, ביטחון תעסוקתי להורים.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סיוע פרטני במיצוי זכויות, כולל פלטפורמת "זכות גדולה" הדיגיטלית. פנייה דרך רכז/ת התמיכה בבית החולים או אתר gdolim.org.il.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סיוע פרטני במיצוי זכויות, כולל פלטפורמת "זכות גדולה" הדיגיטלית. פנייה דרך רכז/ת התמיכה בבית החולים או אתר gdolim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה לזכויות החולה בישראל</div>
 <div class="org-detail">ייצוג חולים ופניות בנושאי זכויות רפואיות. מאגר עמותות ושירותים לחולי סרטן.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.patients-rights.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">קו פתוח לפניות פרטניות של חולים ובני משפחה - בטלפון, אימייל, פייסבוק ובפורומים באתר patients-rights.org. ללא תשלום; במקרה הצורך האגודה פונה בשם החולה לגורם הרלוונטי ("סינגור") ומעניקה ייעוץ משפטי במקרים מיוחדים.</div></div>
+<a class="org-link" href="https://www.patients-rights.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">קו פתוח לפניות פרטניות של חולים ובני משפחה - בטלפון, אימייל, פייסבוק ובפורומים באתר patients-rights.org. ללא תשלום; במקרה הצורך האגודה פונה בשם החולה לגורם הרלוונטי ("סינגור") ומעניקה ייעוץ משפטי במקרים מיוחדים.</div></div>
 <div class="org-card">
 <div class="org-name">מיזם אולקן — All Can</div>
 <div class="org-detail">גוף-גג המאגד את כלל עמותות חולי הסרטן בישראל. מפעיל שירות "All Can" לסיוע בהסעות, שינוי מועד תור, שינוי מקום טיפול ותיאום טיפולים. ערך סקר ל-162,000 מחלימים (2025).</div>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://www.google.com/search?q=מיזם+אולקן+ישראל+עמותות+סרטן" rel="noopener noreferrer" target="_blank">🔗 חפש בגוגל</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מתפקד בעיקר כפורטל הכוונה ומידע: באתר all-can.org.il בוחרים את שלב המחלה (אבחון / טיפולים / סיום טיפול) ומקבלים הפניה לגורמי הסיוע הרלוונטיים. לא אותר תהליך "בקשת סיוע" ישיר לשירותי הסעות או שינוי תור המנוהל על ידי אולקן עצמו.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מתפקד בעיקר כפורטל הכוונה ומידע: באתר all-can.org.il בוחרים את שלב המחלה (אבחון / טיפולים / סיום טיפול) ומקבלים הפניה לגורמי הסיוע הרלוונטיים. לא אותר תהליך "בקשת סיוע" ישיר לשירותי הסעות או שינוי תור המנוהל על ידי אולקן עצמו.</div></div><div class="org-card">
 <div class="org-name">ידי אור</div>
 <div class="org-detail">מנגישה מגוון טיפולי רפואה משלימה וטיפולים רגשיים לחולים במחלות קשות ומרותקי בית — כולל חולי סרטן. שירות ארצי.</div>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://www.yedeior.org/patients" rel="noopener noreferrer" target="_blank">🔗 לטופס ההרשמה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לפי אתר העמותה: מיועד לחולי סרטן עם מחלה פעילה (ללא הגבלת גיל), חולי מחלות ניווניות (ALS, שיתוק מוחין, טרשת נפוצה ועוד — גם ללא הגבלת גיל), מקבלי קצבת נכות 100% (עד גיל 67), ונפגעי מלחמת "חרבות ברזל" (20% נכות ומעלה). עלות סמלית של 70 ₪ לטיפול, המשולמת ישירות למטפל/ת. סוגי טיפול: עיסוי שוודי, עיסוי תאילנדי, עיסוי רפואי, רפלקסולוגיה, דיקור סיני וליווי רוחני. נרשמים במילוי "טופס בקשה לטיפול" באתר yedeior.org, והעמותה חוזרת לפונה בהקדם.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לפי אתר העמותה: מיועד לחולי סרטן עם מחלה פעילה (ללא הגבלת גיל), חולי מחלות ניווניות (ALS, שיתוק מוחין, טרשת נפוצה ועוד — גם ללא הגבלת גיל), מקבלי קצבת נכות 100% (עד גיל 67), ונפגעי מלחמת "חרבות ברזל" (20% נכות ומעלה). עלות סמלית של 70 ₪ לטיפול, המשולמת ישירות למטפל/ת. סוגי טיפול: עיסוי שוודי, עיסוי תאילנדי, עיסוי רפואי, רפלקסולוגיה, דיקור סיני וליווי רוחני. נרשמים במילוי "טופס בקשה לטיפול" באתר yedeior.org, והעמותה חוזרת לפונה בהקדם.</div></div><div class="org-card">
 <div class="org-name">הרב פירר — עזרא למרפא</div>
 <div class="org-detail">ייעוץ רפואי אישי ומקצועי חינם: ניתוח המסמכים הרפואיים ופנייה לבכירי הרופאים בארץ ובחו"ל. גם: הסעות אמבולנס, השאלת ציוד רפואי, הטסת חולים, יבוא תרופות נדירות, ו"קיץ של חיוכים" — ימי קיץ לחולי סרטן. פועלת מ-1979. חתן פרס ישראל.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 03-5777001 (א׳–ה׳ 9:30–10:00)</div><span class="free-tag">ללא תשלום</span><span class="age-tag">כל הגילאים</span><a class="org-link" href="https://www.ezra-lemarpe.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">כל הפעולות ללא כל תשלום. לייעוץ טלפוני עם הרב עצמו: ימים א',ב',ד',ה' בשעה 11:00, טל' 03-5777001. לתיאום פגישה פרונטלית: טל' 03-5777000 שלוחה 1 (א'-ה' 9:00–12:00, אם אין מענה יש להשאיר מספר לחזרה). למקרים דחופים: 052-7650750 בשעה 22:30 (א',ב',ג',ה',מוצ"ש) לתיאום פגישה קצרה למחרת בבוקר.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">כל הפעולות ללא כל תשלום. לייעוץ טלפוני עם הרב עצמו: ימים א',ב',ד',ה' בשעה 11:00, טל' 03-5777001. לתיאום פגישה פרונטלית: טל' 03-5777000 שלוחה 1 (א'-ה' 9:00–12:00, אם אין מענה יש להשאיר מספר לחזרה). למקרים דחופים: 052-7650750 בשעה 22:30 (א',ב',ג',ה',מוצ"ש) לתיאום פגישה קצרה למחרת בבוקר.</div></div><div class="org-card">
 <div class="org-name">הרב פישר — מגן לחולה</div>
 <div class="org-detail">ייעוץ רפואי חינם מהרב בנימין פישר, מוותיקי היועצים הרפואיים בישראל. קיצור זמני המתנה לבדיקות, הכוונה לרופאים המתאימים, השאלת ציוד רפואי, שינוע חולים לטיפולים, הטסת חולים לחו"ל. פועלת מ-1994.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 WhatsApp: 02-644-2000</div><span class="free-tag">ללא תשלום</span><span class="age-tag">כל הגילאים</span><a class="org-link" href="https://magen.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">משרד: טל' 02-644-2000, ימים א'-ה' 10:30–17:00. חשוב: שאלות רפואיות נענות אך ורק בפנייה טלפונית - טופס יצירת הקשר באתר מיועד למידע כללי על העמותה בלבד. ניתן לשלוח מסמכים מראש במייל או בפקס 02-643-5479.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">משרד: טל' 02-644-2000, ימים א'-ה' 10:30–17:00. חשוב: שאלות רפואיות נענות אך ורק בפנייה טלפונית - טופס יצירת הקשר באתר מיועד למידע כללי על העמותה בלבד. ניתן לשלוח מסמכים מראש במייל או בפקס 02-643-5479.</div></div><div class="org-card">
 <div class="org-name">מכללת מעיינות — קליניקה בעלות מוזלת</div>
 <div class="org-detail">קליניקת רפואה משלימה בעלות מוזלת בגבעת שאול, ירושלים: רפלקסולוגיה, עיסוי רפואי, טווינא, שיאצו, דיקור סיני, צמחי מרפא ופרחי באך. קליניקת סטודנטים/מתמחים (30–50 ₪) וקליניקה קהילתית של בוגרים מוסמכים (65–120 ₪).</div>
 <span class="age-tag">נשים וילדים בלבד</span>
-<a class="org-link" href="https://mayanot.co.il/clinic/" rel="noopener noreferrer" target="_blank">🔗 לפרטי הקליניקה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיקום: רח' בית הדפוס 11, גבעת שאול, ירושלים. טל' 02-6510888. פתוח לציבור הרחב, לא מוגבל לחולי סרטן בלבד. שימו לב: לפי אתר העמותה הקליניקה מיועדת לנשים ולילדים בלבד — לא צוין שירות לגברים.</div></div><div class="org-card">
+<a class="org-link" href="https://mayanot.co.il/clinic/" rel="noopener noreferrer" target="_blank">🔗 לפרטי הקליניקה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיקום: רח' בית הדפוס 11, גבעת שאול, ירושלים. טל' 02-6510888. פתוח לציבור הרחב, לא מוגבל לחולי סרטן בלבד. שימו לב: לפי אתר העמותה הקליניקה מיועדת לנשים ולילדים בלבד — לא צוין שירות לגברים.</div></div><div class="org-card">
 <div class="org-name">בית רפאלה</div>
 <div class="org-detail">טיפולי רפואה משלימה בעלות 100 ₪ לטיפול, במקום או בקליניקת המטפל/ת. גם יוגה, פילאטיס ובריכה בעלות 600 ₪ לחצי שנה. ממוקם בדרך חברון, ירושלים.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 050-2698488</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=בית+רפאלה+דרך+חברון+ירושלים+רפואה+משלימה" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית לתיאום.</div></div><div class="org-card">
+<a class="org-link-google org-link" href="https://www.google.com/search?q=בית+רפאלה+דרך+חברון+ירושלים+רפואה+משלימה" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית לתיאום.</div></div><div class="org-card">
 <div class="org-name">מכללת רידמן — קליניקות המתמחים</div>
 <div class="org-detail">קליניקות סטודנטים בעלות מוזלת בהשגחת מטפלים מוסמכים: רפלקסולוגיה, נטורופתיה, תזונה טבעית, צמחי מרפא ודיקור סיני, שיאצו, טווינא וייעוץ/אימון. כ-12,000 טיפולים בשנה, בסניפים בתל אביב, ירושלים, חיפה, באר שבע ואילת.</div>
-<a class="org-link" href="https://www.reidman.co.il/קליניקות-המתמחים-של-רידמן" rel="noopener noreferrer" target="_blank">🔗 לפרטי הקליניקות</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לציבור הרחב, לא מוגבל לחולי סרטן בלבד. יש לפנות דרך אתר reidman.co.il לתיאום ולבירור המחירים המדויקים בכל סניף. מחירון לדוגמה (סניף ירושלים): דיקור סיני 65 ₪/מפגש (מינימום 10 מפגשים), תזונה טבעית 100 ₪ לסדרת 2 מפגשים, נטורופתיה 150 ₪ לסדרת 3 מפגשים, רפלקסולוגיה/טווינא/שיאצו 75 ₪/מפגש (מינימום 8 מפגשים).</div></div><div class="org-card">
+<a class="org-link" href="https://www.reidman.co.il/קליניקות-המתמחים-של-רידמן" rel="noopener noreferrer" target="_blank">🔗 לפרטי הקליניקות</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לציבור הרחב, לא מוגבל לחולי סרטן בלבד. יש לפנות דרך אתר reidman.co.il לתיאום ולבירור המחירים המדויקים בכל סניף. מחירון לדוגמה (סניף ירושלים): דיקור סיני 65 ₪/מפגש (מינימום 10 מפגשים), תזונה טבעית 100 ₪ לסדרת 2 מפגשים, נטורופתיה 150 ₪ לסדרת 3 מפגשים, רפלקסולוגיה/טווינא/שיאצו 75 ₪/מפגש (מינימום 8 מפגשים).</div></div><div class="org-card">
 <div class="org-name">דרכי מרים — סיוע בירוקרטי לחולים</div>
 <div class="org-detail">סיוע מנהלי לחולים מאושפזים ולמשפחותיהם: קביעת תורים וקיצורם, העברת מסמכים בין בתי חולים/קופות חולים/משרדי ממשלה, והגשת בקשות לתרופות מיוחדות. למעלה מ-5,000 חולים נעזרו עד כה.</div>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://darcheimiriam.org.il/%d7%a1%d7%99%d7%95%d7%a2-%d7%91%d7%99%d7%a8%d7%95%d7%a7%d7%a8%d7%98%d7%99/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסמו קריטריונים מדויקים באתר. יש לפנות טלפונית או במייל לתיאום: טל' 077-414-7777, מייל info@darcheimiriam.org.il.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסמו קריטריונים מדויקים באתר. יש לפנות טלפונית או במייל לתיאום: טל' 077-414-7777, מייל info@darcheimiriam.org.il.</div></div><div class="org-card">
 <div class="org-name">עמותת עזרי — הכוונה רפואית והפניות</div>
 <div class="org-detail">הכוונה מקצועית ומידע מעודכן על כלל נותני השירותים בתחום הבריאות — רופאים, מומחים ומטפלים, בישראל ובעולם, מבוסס על מאגר מידע בינלאומי.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://www.ezri.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר מספר טלפון פומבי באתר — יצירת קשר מתבצעת דרך טופס פנייה מקוון בלבד.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר מספר טלפון פומבי באתר — יצירת קשר מתבצעת דרך טופס פנייה מקוון בלבד.</div></div></div>
 </section>
 <!-- 10.5 הטבות כלכליות ומס -->
 <section class="category" id="benefits">
@@ -350,59 +356,59 @@ footer a{color:var(--gold2)}
 <div class="org-name">פטור ממס הכנסה לחולי סרטן (נכות 90%+)</div>
 <div class="org-detail">מי שוועדה רפואית קבעה לו דרגת נכות של 90% ומעלה בעקבות המחלה, והוא משלם או שילם מס הכנסה, זכאי לפטור ממס לפי סעיף 9(5) לפקודת מס הכנסה — לעיתים גם עם החזר רטרואקטיבי.</div>
 <span class="gov-tag">רשות המסים</span>
-<a class="org-link" href="https://app.tepez.co.il/c/605b1d1a1254a97c0b9fcedd/run/" rel="noopener noreferrer" target="_blank">🔗 טופס בקשה מקוון</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">התהליך הרשמי: מי שאין לו עדיין קביעת נכות מגיש לרשות המסים טופס 169 לבקשת ועדה רפואית, ומי שכבר נקבעה לו נכות 90%+ מגיש טופס 1516 בצירוף פרוטוקול רפואי ותלוש שכר — ללא עלות, דרך אתר gov.il ("טופס 1516"), בדואר או במשרד שומה. כפתור הטופס למעלה שייך ליוזמה פרטית-התנדבותית ("הגל הירוק") הפועלת בשיתוף עם רשות המסים ואינה אתר ממשלתי בעצמה — מומלץ להכיר גם את הערוץ הרשמי דרך gov.il.</div></div>
+<a class="org-link" href="https://app.tepez.co.il/c/605b1d1a1254a97c0b9fcedd/run/" rel="noopener noreferrer" target="_blank">🔗 טופס בקשה מקוון</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">התהליך הרשמי: מי שאין לו עדיין קביעת נכות מגיש לרשות המסים טופס 169 לבקשת ועדה רפואית, ומי שכבר נקבעה לו נכות 90%+ מגיש טופס 1516 בצירוף פרוטוקול רפואי ותלוש שכר — ללא עלות, דרך אתר gov.il ("טופס 1516"), בדואר או במשרד שומה. כפתור הטופס למעלה שייך ליוזמה פרטית-התנדבותית ("הגל הירוק") הפועלת בשיתוף עם רשות המסים ואינה אתר ממשלתי בעצמה — מומלץ להכיר גם את הערוץ הרשמי דרך gov.il.</div></div>
 <div class="org-card">
 <div class="org-name">הנחה בארנונה לחולי סרטן</div>
 <div class="org-detail">רשויות מקומיות רשאיות להעניק הנחה בארנונה על דירת המגורים לפי מעמד הנכות — עד כ-80% למקבלי קצבת נכות מלאה (75%+), עד כ-40% למי שנקבעה לו נכות רפואית 90%+ ללא קצבה, ועד כ-33% להורים לילד נכה.</div>
 <span class="gov-tag">רשות מקומית</span>
-<a class="org-link" href="https://www.kolzchut.org.il/he/הנחה_בארנונה_לחולי_סרטן" rel="noopener noreferrer" target="_blank">🔗 לפירוט מלא ולטפסים</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש להצטייד באישור אחוזי נכות מהביטוח הלאומי או מוועדה רפואית של רשות המסים, ולפנות עמו למחלקת ההנחות/הארנונה בעירייה או במועצה המקומית למילוי הטופס הספציפי שלה. שימו לב: זו סמכות רשות מקומית ולא חובה חוקית, כך שהתנאים המדויקים משתנים בין רשות לרשות — במקרים גבוליים אפשר לפנות לוועדת החריגים.</div></div>
+<a class="org-link" href="https://www.kolzchut.org.il/he/הנחה_בארנונה_לחולי_סרטן" rel="noopener noreferrer" target="_blank">🔗 לפירוט מלא ולטפסים</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש להצטייד באישור אחוזי נכות מהביטוח הלאומי או מוועדה רפואית של רשות המסים, ולפנות עמו למחלקת ההנחות/הארנונה בעירייה או במועצה המקומית למילוי הטופס הספציפי שלה. שימו לב: זו סמכות רשות מקומית ולא חובה חוקית, כך שהתנאים המדויקים משתנים בין רשות לרשות — במקרים גבוליים אפשר לפנות לוועדת החריגים.</div></div>
 <div class="org-card">
 <div class="org-name">הנחה בתעריף המים למקבלי קצבאות ביטוח לאומי</div>
 <div class="org-detail">אין הנחה ייעודית ל"חולי סרטן" בחשבון המים, אך מי שמקבל קצבת נכות כללית, קצבת שירותים מיוחדים, קצבת ניידות, גמלת סיעוד או קצבת ילד נכה זכאי לכמות מים כפולה בתעריף הנמוך (7 מ"ק לנפש בחודש במקום 3.5).</div>
 <span class="gov-tag">תאגידי מים</span>
-<a class="org-link" href="https://www.kolzchut.org.il/he/חשבון_מים" rel="noopener noreferrer" target="_blank">🔗 לבדיקת זכאות</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ההטבה ניתנת ברוב המקרים אוטומטית, בעקבות העברת נתונים מהביטוח הלאומי לתאגיד המים. אם קיבלתם קצבה מהסוגים שצוינו וההנחה לא מופיעה בחשבון, יש לפנות לתאגיד המים המקומי (למשל מי-אביבים, מי-שבע) או למוקד *6050.</div></div>
+<a class="org-link" href="https://www.kolzchut.org.il/he/חשבון_מים" rel="noopener noreferrer" target="_blank">🔗 לבדיקת זכאות</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ההטבה ניתנת ברוב המקרים אוטומטית, בעקבות העברת נתונים מהביטוח הלאומי לתאגיד המים. אם קיבלתם קצבה מהסוגים שצוינו וההנחה לא מופיעה בחשבון, יש לפנות לתאגיד המים המקומי (למשל מי-אביבים, מי-שבע) או למוקד *6050.</div></div>
 <div class="org-card">
 <div class="org-name">דמי מחלה מלאים כבר מהיום הראשון</div>
 <div class="org-detail">מאז יוני 2022 זכאים עובדים חולי סרטן (וגם מטופלי דיאליזה) לדמי מחלה מלאים כבר מהיום הראשון להיעדרות — במקום הכלל הרגיל של יום ראשון ללא תשלום, יומיים בחצי שכר ותשלום מלא רק מהיום הרביעי. ההטבה חלה גם על ימי בדיקות וטיפולים תקופתיים.</div>
 <span class="gov-tag">חוק</span>
-<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%96%d7%9b%d7%90%d7%95%d7%aa-%d7%9c%d7%99%d7%9e%d7%99-%d7%9e%d7%97%d7%9c%d7%94/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ההטבה חלה אוטומטית על כל עובד/ת שכיר/ה עם אישור רפואי מתאים — יש להציג למעסיק תעודת מחלה כרגיל, כולל על ימי בדיקות וטיפולים. אם המעסיק מסרב לשלם לפי הכלל המיטיב, אפשר לפנות לאגודה לזכויות החולה בישראל או לנציבות שוויון זכויות לאנשים עם מוגבלות.</div></div>
+<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%96%d7%9b%d7%90%d7%95%d7%aa-%d7%9c%d7%99%d7%9e%d7%99-%d7%9e%d7%97%d7%9c%d7%94/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ההטבה חלה אוטומטית על כל עובד/ת שכיר/ה עם אישור רפואי מתאים — יש להציג למעסיק תעודת מחלה כרגיל, כולל על ימי בדיקות וטיפולים. אם המעסיק מסרב לשלם לפי הכלל המיטיב, אפשר לפנות לאגודה לזכויות החולה בישראל או לנציבות שוויון זכויות לאנשים עם מוגבלות.</div></div>
 <div class="org-card">
 <div class="org-name">ביטוח משכנתא לחולי סרטן ומחלימים</div>
 <div class="org-detail">חוק שוויון זכויות לאנשים עם מוגבלות קובע שמבטח אינו יכול לסרב אוטומטית לבטח חיים לצורך משכנתא רק בשל אבחנת סרטן, כאשר תוחלת החיים הצפויה היא 5 שנים לפחות (גם אם המחלה מקצרת אותה בכ-3 שנים). הכיסוי ניתן עד מחצית מסכום ההלוואה ולא יותר מ-500,000 ₪, עם תקופת אכשרה של שנתיים וחצי, כאשר המדינה מסבסדת חלק מהפרמיה.</div>
 <span class="gov-tag">חוק שוויון זכויות לנכים</span>
-<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%91%d7%99%d7%98%d7%95%d7%97-%d7%9e%d7%a9%d7%9b%d7%a0%d7%aa%d7%90-%d7%9c%d7%9b%d7%95%d7%9c%d7%9d/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מומלץ להגיע עם מסמכים רפואיים עדכניים, לנהל משא ומתן ולהשוות הצעות בין כמה חברות ביטוח, ואף לשקול פיצול הכיסוי בין כמה מבטחים. במקרה של סירוב או תוספת פרמיה בלתי סבירה אפשר לערער ולפנות לממונה על שוק ההון, ביטוח וחיסכון.</div></div>
+<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%91%d7%99%d7%98%d7%95%d7%97-%d7%9e%d7%a9%d7%9b%d7%a0%d7%aa%d7%90-%d7%9c%d7%9b%d7%95%d7%9c%d7%9d/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מומלץ להגיע עם מסמכים רפואיים עדכניים, לנהל משא ומתן ולהשוות הצעות בין כמה חברות ביטוח, ואף לשקול פיצול הכיסוי בין כמה מבטחים. במקרה של סירוב או תוספת פרמיה בלתי סבירה אפשר לערער ולפנות לממונה על שוק ההון, ביטוח וחיסכון.</div></div>
 <div class="org-card">
 <div class="org-name">זכויות לסטודנטים חולי/מחלימי סרטן</div>
 <div class="org-detail">סטודנט שוועדה רפואית של הביטוח הלאומי קבעה לו נכות של 20% ומעלה עשוי להיות זכאי לסיוע במימון לימודים או הכשרה מקצועית במסגרת "שיקום מקצועי" — בנוסף להקלות ולמלגות שכל מוסד לימודים קובע בעצמו.</div>
 <span class="age-tag">סטודנטים</span>
-<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%96%d7%9b%d7%95%d7%99%d7%95%d7%aa-%d7%9c%d7%a1%d7%98%d7%95%d7%93%d7%a0%d7%98%d7%99%d7%9d/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש להגיש תביעה לשיקום מקצועי לביטוח הלאומי (בכפוף לגיל 18+ ולקביעת נכות של 20% לפחות), ובמקביל לפנות ישירות לדיקנאט הסטודנטים ולאגודת הסטודנטים במוסד הלימודים — לכל מוסד מדיניות שונה של דחיית מבחנים, מלגות ותמיכה אקדמית.</div></div>
+<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%96%d7%9b%d7%95%d7%99%d7%95%d7%aa-%d7%9c%d7%a1%d7%98%d7%95%d7%93%d7%a0%d7%98%d7%99%d7%9d/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש להגיש תביעה לשיקום מקצועי לביטוח הלאומי (בכפוף לגיל 18+ ולקביעת נכות של 20% לפחות), ובמקביל לפנות ישירות לדיקנאט הסטודנטים ולאגודת הסטודנטים במוסד הלימודים — לכל מוסד מדיניות שונה של דחיית מבחנים, מלגות ותמיכה אקדמית.</div></div>
 <div class="org-card">
 <div class="org-name">זכויות חולי סרטן במקום העבודה</div>
 <div class="org-detail">אין חובה לגלות למעסיק את האבחנה (מעבר להצגת אישורים על היעדרויות), וחוק שוויון זכויות לאנשים עם מוגבלות אוסר לפטר עובד בשל מחלתו ומקנה זכות לבקש התאמת תפקיד סבירה. לצד זאת חלות גם זכויות דמי המחלה המלאים מהיום הראשון (ראו כרטיס נפרד) וזכאות לשיקום מקצועי דרך הביטוח הלאומי למי שלא יכול לחזור לתפקידו הקודם.</div>
 <span class="gov-tag">חוק שוויון זכויות לנכים</span>
-<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%96%d7%9b%d7%95%d7%99%d7%95%d7%aa-%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%94%d7%a2%d7%91%d7%95%d7%93%d7%94/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אם נתקלתם בפיטורים, בסירוב להתאמות או באפליה בעבודה בשל המחלה, אפשר לפנות לקו הפתוח של האגודה לזכויות האזרח (ACRI) או לנציבות שוויון זכויות לאנשים עם מוגבלות במשרד המשפטים. גם לבן/בת הזוג המלווה יכולה להיות זכאות לימי היעדרות מיוחדים מעבודתם.</div></div>
+<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%d7%96%d7%9b%d7%95%d7%99%d7%95%d7%aa-%d7%91%d7%9e%d7%a7%d7%95%d7%9d-%d7%94%d7%a2%d7%91%d7%95%d7%93%d7%94/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אם נתקלתם בפיטורים, בסירוב להתאמות או באפליה בעבודה בשל המחלה, אפשר לפנות לקו הפתוח של האגודה לזכויות האזרח (ACRI) או לנציבות שוויון זכויות לאנשים עם מוגבלות במשרד המשפטים. גם לבן/בת הזוג המלווה יכולה להיות זכאות לימי היעדרות מיוחדים מעבודתם.</div></div>
 <div class="org-card">
 <div class="org-name">קצבת אובדן כושר עבודה</div>
 <div class="org-detail">מי שכושר ההשתכרות שלו נפגע ב-50% לפחות עקב המחלה או הטיפולים עשוי להיות זכאי לקצבת אובדן כושר עבודה, לפי דרגת אי-הכושר שנקבעה (60%, 65%, 74% או 100%) — דרך הביטוח הלאומי (קצבת נכות כללית), קרן הפנסיה או ביטוח מנהלים, בהתאם לביטוחים הקיימים.</div>
 <span class="gov-tag">מספר גורמים</span>
-<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%90%D7%95%D7%91%D7%93%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-%D7%A2%D7%91%D7%95%D7%93%D7%94/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">כל גורם (ביטוח לאומי / קרן פנסיה / ביטוח מנהלים) בודק זכאות בנפרד דרך ועדה רפואית משלו, כך שהכרה באחד אינה מבטיחה הכרה באחר, ולעיתים אפשר לקבל מכמה גורמים יחד בכפוף למגבלות. הסכומים מתעדכנים מעת לעת, ויש זכות ערעור על קביעת דרגת אי-הכושר.</div></div>
+<a class="org-link" href="https://www.stop-cancer.co.il/need-to-know/%D7%94%D7%9E%D7%93%D7%A8%D7%99%D7%9A-%D7%94%D7%9E%D7%9C%D7%90-%D7%9C%D7%90%D7%95%D7%91%D7%93%D7%9F-%D7%9B%D7%95%D7%A9%D7%A8-%D7%A2%D7%91%D7%95%D7%93%D7%94/" rel="noopener noreferrer" target="_blank">🔗 למדריך המלא</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">כל גורם (ביטוח לאומי / קרן פנסיה / ביטוח מנהלים) בודק זכאות בנפרד דרך ועדה רפואית משלו, כך שהכרה באחד אינה מבטיחה הכרה באחר, ולעיתים אפשר לקבל מכמה גורמים יחד בכפוף למגבלות. הסכומים מתעדכנים מעת לעת, ויש זכות ערעור על קביעת דרגת אי-הכושר.</div></div>
 <div class="org-card">
 <div class="org-name">ועדת חריגים בקופת החולים — תרופות מחוץ לסל</div>
 <div class="org-detail">כל קופת חולים מחויבת בוועדת חריגים שניתן לפנות אליה בבקשה למימון תרופה או טיפול אונקולוגי שאינם כלולים בסל הבריאות. הפסיקה קבעה שעצם היעדרה של תרופה מהסל אינו מהווה עילה מספקת לסירוב לחולה סרטן.</div>
 <span class="gov-tag">קופות החולים</span>
-<a class="org-link" href="https://www.kolzchut.org.il/he/פנייה_לוועדת_החריגים_של_קופת_חולים" rel="noopener noreferrer" target="_blank">🔗 איך פונים לוועדת החריגים</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש לפנות בכתב לוועדת החריגים של קופת החולים בצירוף מכתב מהרופא/ה המטפל/ת המנמק רפואית את הצורך בתרופה, ותיעוד רפואי תומך (תוצאות בדיקות, חוות דעת מומחה). מומלץ להיעזר בעובד/ת סוציאלי/ת אונקולוגי/ת או בעמותת זכויות בהכנת הפנייה ובערעור אם נדחתה.</div></div><div class="org-card">
+<a class="org-link" href="https://www.kolzchut.org.il/he/פנייה_לוועדת_החריגים_של_קופת_חולים" rel="noopener noreferrer" target="_blank">🔗 איך פונים לוועדת החריגים</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש לפנות בכתב לוועדת החריגים של קופת החולים בצירוף מכתב מהרופא/ה המטפל/ת המנמק רפואית את הצורך בתרופה, ותיעוד רפואי תומך (תוצאות בדיקות, חוות דעת מומחה). מומלץ להיעזר בעובד/ת סוציאלי/ת אונקולוגי/ת או בעמותת זכויות בהכנת הפנייה ובערעור אם נדחתה.</div></div><div class="org-card">
 <div class="org-name">הבטחת הכנסה בשל מחלה זמנית</div>
 <div class="org-detail">מסלול נפרד מקצבת הנכות: מי שאינו מסוגל לעבוד באופן זמני עקב מחלה, תאונה או ניתוח — ועומד בתנאי הכנסה ורכוש — עשוי להיות זכאי לגמלת הבטחת הכנסה מהביטוח הלאומי לתקופת אי-הכושר, גם ללא קביעת נכות רפואית.</div>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.kolzchut.org.il/he/הבטחת_הכנסה" rel="noopener noreferrer" target="_blank">🔗 לפרטים מלאים</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">בדיקת זכאות תלוית הכנסה ורכוש של המבקש/ת ובני משפחתו/ה. יש להגיש תביעה לגמלת הבטחת הכנסה בסניף הביטוח הלאומי באזור המגורים בצירוף אישור רפואי על אי-הכושר הזמני לעבודה. שווה לברר גם מול העובד/ת הסוציאלי/ת בבית החולים.</div></div><div class="org-card">
+<a class="org-link" href="https://www.kolzchut.org.il/he/הבטחת_הכנסה" rel="noopener noreferrer" target="_blank">🔗 לפרטים מלאים</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">בדיקת זכאות תלוית הכנסה ורכוש של המבקש/ת ובני משפחתו/ה. יש להגיש תביעה לגמלת הבטחת הכנסה בסניף הביטוח הלאומי באזור המגורים בצירוף אישור רפואי על אי-הכושר הזמני לעבודה. שווה לברר גם מול העובד/ת הסוציאלי/ת בבית החולים.</div></div><div class="org-card">
 <div class="org-name">שימור פוריות לפני טיפולים אונקולוגיים</div>
 <div class="org-detail">הקפאת ביציות, עוברים או רקמת שחלה ממומנת בסל הבריאות מאז 2011 לנשים שעומדות לעבור טיפול כימותרפי או קרינתי שעלול לפגוע בפוריות, דרך יחידות ה-IVF בבתי החולים. משך אחסון ראשוני 5 שנים (ניתן להארכה), בתשלום דמי אחסון.</div>
 <span class="gov-tag">סל הבריאות</span>
-<a class="org-link" href="https://www.kolzchut.org.il/he/שימור_פוריות" rel="noopener noreferrer" target="_blank">🔗 לפרטים מלאים</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש לפנות ליחידת ה-IVF/פוריות בבית החולים המטפל, רצוי לפני תחילת הטיפול האונקולוגי, בתיאום עם הצוות האונקולוגי. נדרשת חתימה על הסכמה מדעת. הפירוט הזמין מתמקד בנשים (הקפאת ביציות/עוברים/רקמת שחלה) — לגברים המעוניינים בהקפאת זרע מומלץ לברר ישירות מול יחידת הפוריות/בנק הזרע בבית החולים לגבי מימון.</div></div><div class="org-card">
+<a class="org-link" href="https://www.kolzchut.org.il/he/שימור_פוריות" rel="noopener noreferrer" target="_blank">🔗 לפרטים מלאים</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש לפנות ליחידת ה-IVF/פוריות בבית החולים המטפל, רצוי לפני תחילת הטיפול האונקולוגי, בתיאום עם הצוות האונקולוגי. נדרשת חתימה על הסכמה מדעת. הפירוט הזמין מתמקד בנשים (הקפאת ביציות/עוברים/רקמת שחלה) — לגברים המעוניינים בהקפאת זרע מומלץ לברר ישירות מול יחידת הפוריות/בנק הזרע בבית החולים לגבי מימון.</div></div><div class="org-card">
 <div class="org-name">תג חניית נכה לחולה אונקולוגי בטיפול פעיל</div>
 <div class="org-detail">תג נכה אינו ניתן אוטומטית עם אבחנת סרטן, אך קיים מסלול ייעודי לחולים אונקולוגיים בטיפול פעיל: אישור מהאונקולוג/ית המטפל/ת על מחלה ממארת פעילה, ללא צורך בקביעת אחוזי נכות מראש כמו במסלולים הרגילים (המבוססים על מגבלת ניידות ברגליים).</div>
 <span class="gov-tag">משרד התחבורה</span>
-<a class="org-link" href="https://www.kolzchut.org.il/he/תג_חניה_לנכה" rel="noopener noreferrer" target="_blank">🔗 לתנאי הזכאות ואופן ההגשה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים בקשה בסניף הדואר או ב"קו לרכב" של משרד התחבורה, בצירוף מכתב מהאונקולוג/ית המאשר מחלה ממארת וטיפול פעיל. זהו מסלול נפרד מהמסלול הרגיל (60%+ נכות רגליים/כיסא גלגלים/עיוורון) ואינו אוטומטי — כל בקשה נבחנת לגופה.</div></div></div>
+<a class="org-link" href="https://www.kolzchut.org.il/he/תג_חניה_לנכה" rel="noopener noreferrer" target="_blank">🔗 לתנאי הזכאות ואופן ההגשה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים בקשה בסניף הדואר או ב"קו לרכב" של משרד התחבורה, בצירוף מכתב מהאונקולוג/ית המאשר מחלה ממארת וטיפול פעיל. זהו מסלול נפרד מהמסלול הרגיל (60%+ נכות רגליים/כיסא גלגלים/עיוורון) ואינו אוטומטי — כל בקשה נבחנת לגופה.</div></div></div>
 </section>
 <!-- 10.6 זכויות ביטוח לאומי -->
 <section class="category" id="btl">
@@ -419,44 +425,44 @@ footer a{color:var(--gold2)}
 <div class="org-detail">קצבה חודשית למי שכושר ההשתכרות נפגע עקב המחלה. לביטוח הלאומי עמוד ייעודי לחולים אונקולוגיים המסביר את התהליך, כולל אפשרות להגיש את התביעה ישירות מבית החולים.</div>
 <span class="age-tag">כל הגילאים</span>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/Disability/Pages/HolimONkologim.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הייעודי בביטוח הלאומי</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לקצבת נכות כללית" (טופס בל/7801) בצירוף מסמכים רפואיים. בחלק מבתי החולים (למשל שיבא וסורוקה) שירות "מחלקה ראשונה" מאפשר לעובד/ת סוציאלי/ת להחתים על הטפסים ולהעביר אותם ישירות לביטוח הלאומי; לעיתים ניתן לקבוע את אחוזי הנכות על סמך מסמכים בלבד, ללא הופעה בוועדה.</div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/Disability/Pages/HolimONkologim.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הייעודי בביטוח הלאומי</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לקצבת נכות כללית" (טופס בל/7801) בצירוף מסמכים רפואיים. בחלק מבתי החולים (למשל שיבא וסורוקה) שירות "מחלקה ראשונה" מאפשר לעובד/ת סוציאלי/ת להחתים על הטפסים ולהעביר אותם ישירות לביטוח הלאומי; לעיתים ניתן לקבוע את אחוזי הנכות על סמך מסמכים בלבד, ללא הופעה בוועדה.</div></div>
 <div class="org-card">
 <div class="org-name">ועדה רפואית ב"מסלול מהיר" לחולי מחלה ממארת</div>
 <div class="org-detail">חולים במחלה ממארת הנמצאים בטיפול אקטיבי, או במצב סופני, זכאים לטיפול בעדיפות ב"מסלול מהיר" של הביטוח הלאומי לקביעת נכות — עם יעד להכרעה תוך כ-30 יום, ולעיתים ללא הופעה פיזית בוועדה.</div>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/Disability/Pages/MaslulYarok.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד המסלול המהיר</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש לציין במפורש בעת הגשת התביעה שמדובר במחלה ממארת בטיפול פעיל או במצב סופני, ולצרף מסמכים רפואיים עדכניים. הרופא המוסמך מטעם הביטוח הלאומי מחליט אם ניתן להכריע על סמך המסמכים בלבד.</div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/Disability/Pages/MaslulYarok.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד המסלול המהיר</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש לציין במפורש בעת הגשת התביעה שמדובר במחלה ממארת בטיפול פעיל או במצב סופני, ולצרף מסמכים רפואיים עדכניים. הרופא המוסמך מטעם הביטוח הלאומי מחליט אם ניתן להכריע על סמך המסמכים בלבד.</div></div>
 <div class="org-card">
 <div class="org-name">קצבת שירותים מיוחדים — זכאות אוטומטית לאונקולוגיים</div>
 <div class="org-detail">קצבה למי שזקוק לעזרה ממשית מאדם אחר בפעולות היום-יום. למטופלים בכימותרפיה מרשימת תרופות מוגדרת קיימת זכאות אוטומטית של 50% למשך חצי שנה, ולחולי גליובלסטומה (GBM) — 112%, על סמך מסמכים רפואיים בלבד וללא ועדת תלות.</div>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/Attendance_Allowance/Pages/OclosyitMeocdot.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הזכאות האוטומטית</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לקצבת שירותים מיוחדים" (טופס בל/7849) עם אישור על הטיפול הכימותרפי או האבחנה. רשימת התרופות המדויקת המזכה בזכאות האוטומטית אינה מתפרסמת במלואה באתר — כדאי לבדוק מול העובד/ת הסוציאלי/ת בבית החולים או במוקד *6050 האם הטיפול שלכם כלול.</div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/Attendance_Allowance/Pages/OclosyitMeocdot.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הזכאות האוטומטית</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לקצבת שירותים מיוחדים" (טופס בל/7849) עם אישור על הטיפול הכימותרפי או האבחנה. רשימת התרופות המדויקת המזכה בזכאות האוטומטית אינה מתפרסמת במלואה באתר — כדאי לבדוק מול העובד/ת הסוציאלי/ת בבית החולים או במוקד *6050 האם הטיפול שלכם כלול.</div></div>
 <div class="org-card">
 <div class="org-name">גמלת סיעוד</div>
 <div class="org-detail">גמלה למבוטחים בגיל פרישה המתגוררים בבית וזקוקים לעזרה ממשית מאדם אחר בפעולות היום-יום או להשגחה — כולל חולי סרטן קשישים. עם ההגעה לגיל פרישה, זכאות לקצבת שירותים מיוחדים (ראו כרטיס קודם) עוברת בדרך כלל למסגרת זו.</div>
 <span class="age-tag">גיל פרישה</span>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/default.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד גמלת הסיעוד</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לגמלת סיעוד" (טופס בל/2600), ולאחר מכן מוערך/ת מטעם הביטוח הלאומי מבצע/ת הערכת תלות הקובעת רמה (1 עד 6) ובהתאם לה סל שירותים או תשלום כספי.</div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/Long_Term_Care/Pages/default.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד גמלת הסיעוד</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לגמלת סיעוד" (טופס בל/2600), ולאחר מכן מוערך/ת מטעם הביטוח הלאומי מבצע/ת הערכת תלות הקובעת רמה (1 עד 6) ובהתאם לה סל שירותים או תשלום כספי.</div></div>
 <div class="org-card">
 <div class="org-name">שיקום מקצועי — חזרה לעבודה אחרי סרטן</div>
 <div class="org-detail">סיוע למחלימים המבקשים לחזור למעגל העבודה: אבחון תעסוקתי, מימון לימודים או הכשרה מקצועית, וליווי במציאת עבודה — למי שבשל המחלה אינו יכול לשוב לתפקידו הקודם.</div>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/Vocational_Rehabilitation/Vocational_Rehabilitation_disabeld/Pages/Zacaut.aspx" rel="noopener noreferrer" target="_blank">🔗 לתנאי הזכאות</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נדרשת קביעת נכות של 20% לפחות בוועדה רפואית של הביטוח הלאומי, גיל 18 ומעלה וטרם הגעה לגיל פרישה. מגישים תביעה לשיקום מקצועי ונפגשים עם עובד/ת סוציאלי/ת שיקומי/ת לבניית תוכנית אישית.</div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/Vocational_Rehabilitation/Vocational_Rehabilitation_disabeld/Pages/Zacaut.aspx" rel="noopener noreferrer" target="_blank">🔗 לתנאי הזכאות</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נדרשת קביעת נכות של 20% לפחות בוועדה רפואית של הביטוח הלאומי, גיל 18 ומעלה וטרם הגעה לגיל פרישה. מגישים תביעה לשיקום מקצועי ונפגשים עם עובד/ת סוציאלי/ת שיקומי/ת לבניית תוכנית אישית.</div></div>
 <div class="org-card">
 <div class="org-name">פטור/הנחה מדמי ביטוח לאומי ובריאות</div>
 <div class="org-detail">מי שמקבל קצבת נכות כללית בשיעור 75% ומעלה פטור באופן אוטומטי מתשלום דמי ביטוח לאומי על הקצבה ועל הכנסות שאינן מעבודה, ומשלם דמי ביטוח בריאות מופחתים בלבד (כ-123 ₪, נכון לינואר 2026).</div>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/Disability/otherbenefits/Pages/%D7%A4%D7%98%D7%95%D7%A8%20%D7%9E%D7%AA%D7%A9%D7%9C%D7%95%D7%9D%20%D7%93%D7%9E%D7%99%20%D7%91%D7%99%D7%98%D7%95%D7%97.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הפטור מדמי ביטוח</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הפטור חל אוטומטית עם קביעת אחוז הנכות, ואינו דורש בקשה נפרדת. שימו לב: זהו פטור מדמי ביטוח לאומי/בריאות בלבד — פטור ממס הכנסה הוא זכות נפרדת של רשות המסים (ראו כרטיס "פטור ממס הכנסה" למעלה).</div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/Disability/otherbenefits/Pages/%D7%A4%D7%98%D7%95%D7%A8%20%D7%9E%D7%AA%D7%A9%D7%9C%D7%95%D7%9D%20%D7%93%D7%9E%D7%99%20%D7%91%D7%99%D7%98%D7%95%D7%97.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הפטור מדמי ביטוח</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הפטור חל אוטומטית עם קביעת אחוז הנכות, ואינו דורש בקשה נפרדת. שימו לב: זהו פטור מדמי ביטוח לאומי/בריאות בלבד — פטור ממס הכנסה הוא זכות נפרדת של רשות המסים (ראו כרטיס "פטור ממס הכנסה" למעלה).</div></div>
 <div class="org-card">
 <div class="org-name">קצבת ילד נכה — מחלה ממארת (סרטן)</div>
 <div class="org-detail">קצבה חודשית להורים לילד עם סרטן, מלידה ועד גיל 18 ו-3 חודשים. הסכום הגבוה ביותר משולם בזמן הטיפולים הכימותרפיים ובחודש שאחריהם (235%, כ-9,126 ₪), ופוחת בהדרגה בהתאם לשלב הטיפול וסוגו.</div>
 <span class="age-tag">הורים לילדים חולים</span>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/Disabled_Child/likuilist/Pages/cancer.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הזכאות לפי מחלה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לקצבת ילד נכה" (טופס בל/7821) בצירוף מסמך רפואי מהרופא המטפל על מצבו התפקודי של הילד. לעיתים ניתן לקבוע זכאות על סמך מסמכים בלבד, ותשלום רטרואקטיבי אפשרי עד 12 חודשים אחורה.</div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/Disabled_Child/likuilist/Pages/cancer.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד הזכאות לפי מחלה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מגישים "תביעה לקצבת ילד נכה" (טופס בל/7821) בצירוף מסמך רפואי מהרופא המטפל על מצבו התפקודי של הילד. לעיתים ניתן לקבוע זכאות על סמך מסמכים בלבד, ותשלום רטרואקטיבי אפשרי עד 12 חודשים אחורה.</div></div>
 <div class="org-card">
 <div class="org-name">קצבת ניידות — לחולים עם פגיעה ברגליים</div>
 <div class="org-detail">קצבה חודשית, הלוואה לרכישת רכב והתאמות ברכב למי שנקבעה לו מוגבלות בניידות ברגליים בוועדה רפואית של משרד הבריאות — רלוונטי לחלק מהחולים האונקולוגיים עם פגיעה תפקודית ברגליים (למשל בעקבות קטיעה, נוירופתיה קשה או גרורות בעצמות הרגליים). אינה ניתנת אוטומטית לכל חולה סרטן.</div>
 <span class="gov-tag">ביטוח לאומי</span>
-<a class="org-link" href="https://www.btl.gov.il/benefits/mobility/Pages/default.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד קצבת הניידות</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נדרשת הפניה של רופא/ה לוועדה רפואית של משרד הבריאות לקביעת דרגת מוגבלות בניידות. מתאים בעיקר למי שהמחלה או הטיפולים בה פגעו ביכולת ההליכה. מגישים את התביעה לביטוח הלאומי לאחר קבלת קביעת הוועדה.</div></div></div>
+<a class="org-link" href="https://www.btl.gov.il/benefits/mobility/Pages/default.aspx" rel="noopener noreferrer" target="_blank">🔗 לעמוד קצבת הניידות</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נדרשת הפניה של רופא/ה לוועדה רפואית של משרד הבריאות לקביעת דרגת מוגבלות בניידות. מתאים בעיקר למי שהמחלה או הטיפולים בה פגעו ביכולת ההליכה. מגישים את התביעה לביטוח הלאומי לאחר קבלת קביעת הוועדה.</div></div></div>
 </section>
 <!-- 3. חינוך -->
 <section class="category" id="edu">
@@ -473,33 +479,33 @@ footer a{color:var(--gold2)}
 <div class="org-detail">חונכים מסייעים לילדים חולי סרטן מגיל גן ועד בגרות בהשלמת חומר נלמד. גם שירות "מחשב לכל ילד" — העברת מחשבים לילדים ללא מחשב בבית.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">ילדים ונוער</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לחונכות: פנייה למחלקת שיקום ותמיכה, טל' 03-5721678. למחשב: מיועד לילדים מגיל 9 ומעלה שאין ברשותם מחשב בבית - גם כן דרך מחלקת שיקום ותמיכה.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לחונכות: פנייה למחלקת שיקום ותמיכה, טל' 03-5721678. למחשב: מיועד לילדים מגיל 9 ומעלה שאין ברשותם מחשב בבית - גם כן דרך מחלקת שיקום ותמיכה.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים — גני החלומות</div>
 <div class="org-detail">גנים חינוכיים-חברתיים צמודי מחלקות אונקולוגיות בבתי חולים, לרצף חינוכי מלא גם בזמן הטיפולים.</div>
 <span class="age-tag">ילדים בגיל גן</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדי גן המאושפזים/מטופלים במחלקות בהן פועלים הגנים. פנייה דרך צוות המחלקה או אתר gdolim.org.il.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדי גן המאושפזים/מטופלים במחלקות בהן פועלים הגנים. פנייה דרך צוות המחלקה או אתר gdolim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">זכרון מנחם</div>
 <div class="org-detail">מרכז יום חינוכי-חברתי-שיקומי, תוכניות להשלמת לימודים, חוגים וסדנאות לילדים חולים.</div>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים/נוער 0–25 עם מחלה המטו-אונקולוגית. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים/נוער 0–25 עם מחלה המטו-אונקולוגית. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 <div class="org-card">
 <div class="org-name">לתת תקווה</div>
 <div class="org-detail">השלמת לימודים חווייתית לילדים חולים כחלק ממערך התמיכה המקיף.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 077-9863279 או טופס באתר latettikva.co.il.</div></div>
+<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 077-9863279 או טופס באתר latettikva.co.il.</div></div>
 <div class="org-card">
 <div class="org-name">להושיט יד</div>
 <div class="org-detail">תמיכה לימודית לילדים חולי סרטן ואחיהם, אשר אורח חייהם נפגע עקב תקופת הטיפול.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 03-9090882.</div></div>
+<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 03-9090882.</div></div>
 <div class="org-card">
 <div class="org-name">עזר מציון — לומדים מהבית</div>
 <div class="org-detail">מערכת וידאו המאפשרת לילדים המרותקים לבית או לבית החולים בשל טיפולים להשתתף מרחוק, בזמן אמת, בשיעורים בכיתה שלהם.</div>
 <span class="age-tag">ילדים ונוער</span>
 <a class="org-link" href="https://ezermizion.org/cancer-support/going-to-school-at-home" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div></div>
 </section>
 <!-- 4. ימי כיף -->
 <section class="category" id="fun">
@@ -515,54 +521,54 @@ footer a{color:var(--gold2)}
 <div class="org-name">זכרון מנחם</div>
 <div class="org-detail">פעילויות שמחה במחלקות בתי החולים, ימי כיף וחוגים לילדים מאושפזים. מתנדבים מגיעים ישירות למחלקות האונקולוגיות.</div>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הפעילות מתקיימת ישירות במחלקות בהן נמצאת העמותה - לא נדרשת הרשמה אישית מראש בד"כ, אלא התחברות דרך צוות המחלקה. לפרטים: טל' 02-6433001.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הפעילות מתקיימת ישירות במחלקות בהן נמצאת העמותה - לא נדרשת הרשמה אישית מראש בד"כ, אלא התחברות דרך צוות המחלקה. לפרטים: טל' 02-6433001.</div></div>
 <div class="org-card">
 <div class="org-name">לתת תקווה</div>
 <div class="org-detail">פעילויות שמחה בבתי חולים, ליווי אישי ומפגשי הגשמת משאלות לילדים חולים.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 077-9863279.</div></div>
+<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 077-9863279.</div></div>
 <div class="org-card">
 <div class="org-name">המעגל של ג'רמי (Jeremy's Circle)</div>
 <div class="org-detail">ימי כיף ופעילויות מגוונות לילדים הגדלים במשפחות המתמודדות עם סרטן, כולל הסעות לאירועים.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="http://www.jeremyscircle.org/he_IL/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל ילד/נער שגדל במשפחה בה הורה/קרוב חלה בסרטן, או שאיבד הורה/קרוב מהמחלה. פנייה: טל' 054-975-0130 או info@jeremyscircle.org. רוב הפעילויות ללא עלות; קמפ הקיץ כרוך בדמי רצינות סמליים (כ-350 ₪ לילד).</div></div>
+<a class="org-link" href="https://www.jeremyscircle.org/he_IL/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל ילד/נער שגדל במשפחה בה הורה/קרוב חלה בסרטן, או שאיבד הורה/קרוב מהמחלה. פנייה: טל' 054-975-0130 או info@jeremyscircle.org. רוב הפעילויות ללא עלות; קמפ הקיץ כרוך בדמי רצינות סמליים (כ-350 ₪ לילד).</div></div>
 <div class="org-card">
 <div class="org-name">להושיט יד</div>
 <div class="org-detail">ימי כיף, טיולים, סדנאות יצירה ופעילויות העשרה לילדים חולים ומשפחותיהם.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 03-9090882.</div></div>
+<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 03-9090882.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים</div>
 <div class="org-detail">חוויות משמחות ופעילויות מיוחדות לילדים חולי סרטן ומשפחותיהם כחלק ממשימת "השמחה" של העמותה.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה דרך רכז/ת התמיכה בבית החולים, או אתר gdolim.org.il.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה דרך רכז/ת התמיכה בבית החולים, או אתר gdolim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">עמותת דובוני החלמה</div>
 <div class="org-detail">מעניקה חיבוקים מלאי אהבה דרך דובונים מיוחדים למטופלים, בהתבסס על מחקרים שהוכיחו את כוח החיבוק בשיפור תהליכי החלמה.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%A2%D7%9E%D7%95%D7%AA%D7%AA%20%D7%93%D7%95%D7%91%D7%95%D7%A0%D7%99%20%D7%94%D7%97%D7%9C%D7%9E%D7%94%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר תהליך בקשה אישי לחולה בודד - הדובונים מחולקים על ידי מתנדבים במסגרת הסכמים מול בתי החולים עצמם. מומלץ לברר מול הצוות הסוציאלי בבית החולים אם הפרויקט פעיל שם, ולא לפנות ישירות כמטופל בודד.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%A2%D7%9E%D7%95%D7%AA%D7%AA%20%D7%93%D7%95%D7%91%D7%95%D7%A0%D7%99%20%D7%94%D7%97%D7%9C%D7%9E%D7%94%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר תהליך בקשה אישי לחולה בודד - הדובונים מחולקים על ידי מתנדבים במסגרת הסכמים מול בתי החולים עצמם. מומלץ לברר מול הצוות הסוציאלי בבית החולים אם הפרויקט פעיל שם, ולא לפנות ישירות כמטופל בודד.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה למלחמה בסרטן</div>
 <div class="org-detail">ימי עיון, אירועי רווחה, אירועי תמיכה וסדנאות "שמחת חיה" לבני נוער שאחד מהוריהם נפטר.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לחולים, מחלימים ובני משפחה ללא תנאי סף מיוחד. פרטים על מועדים קרובים: הסניף האזורי, או טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לחולים, מחלימים ובני משפחה ללא תנאי סף מיוחד. פרטים על מועדים קרובים: הסניף האזורי, או טל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">סאנרייז ישראל</div>
 <div class="org-detail">פעילות פנאי דו-שבועית ישירות במחלקות האונקולוגיות לילדים בבתי החולים רמב"ם וסורוקה. קייטנות יום בחופשות האביב והקיץ לילדים חולי סרטן מכל המגזרים — ללא עלות למשפחות.</div>
 <span class="free-tag">ללא תשלום</span><span class="age-tag">ילדים</span>
 <a class="org-link" href="https://www.sunriseisrael.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אין הרשמה אישית "מבחוץ" - הפעילות מתקיימת רק במחלקות הילדים בבתי החולים רמב"ם וסורוקה, לכל הילדים המאושפזים שם ואחיהם. מכל המגזרים, ללא עלות. אתר רשמי: sunriseisrael.org.il.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אין הרשמה אישית "מבחוץ" - הפעילות מתקיימת רק במחלקות הילדים בבתי החולים רמב"ם וסורוקה, לכל הילדים המאושפזים שם ואחיהם. מכל המגזרים, ללא עלות. אתר רשמי: sunriseisrael.org.il.</div></div><div class="org-card">
 <div class="org-name">משאלת לב</div>
 <div class="org-detail">הגשמת משאלות לילדים החולים במחלות מסכנות חיים. ה-Wish Challenge — סדנאות לחברות המאפשרות לעובדים לעצב ולהגשים משאלה של ילד חולה. פועלות ברחבי הארץ.</div>
 <span class="age-tag">ילדים</span>
 <a class="org-link" href="https://makeawish.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תנאי סף: ילדים בגילאי 3–18 החולים במחלה מסכנת חיים. בדרך כלל ההפניה מגיעה דרך העובד/ת הסוציאלי/ת במחלקת הילדים בבית החולים; ניתן גם לפנות ישירות לעמותה בטלפון/מייל/פקס. אתר רשמי: makeawish.org.il.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תנאי סף: ילדים בגילאי 3–18 החולים במחלה מסכנת חיים. בדרך כלל ההפניה מגיעה דרך העובד/ת הסוציאלי/ת במחלקת הילדים בבית החולים; ניתן גם לפנות ישירות לעמותה בטלפון/מייל/פקס. אתר רשמי: makeawish.org.il.</div></div><div class="org-card">
 <div class="org-name">חסדי יאיר</div>
 <div class="org-detail">מתנדבים המגיעים למחלקות האונקולוגיות לילדים ומשמחים את הילדים המאושפזים ואת משפחותיהם בפעילויות שמחה ומתנות.</div>
 <span class="free-tag">ללא תשלום</span><span class="age-tag">ילדים</span>
 <a class="org-link" href="https://hyair.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פועלים כחלק מהמערך בתוך המחלקות האונקולוגיות עצמן - לכל הילדים המאושפזים שם, ללא הבדל דת/גזע/מין. אתר רשמי: hyair.org.il.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פועלים כחלק מהמערך בתוך המחלקות האונקולוגיות עצמן - לכל הילדים המאושפזים שם, ללא הבדל דת/גזע/מין. אתר רשמי: hyair.org.il.</div></div></div>
 </section>
 <!-- 5. חופשות ונופש -->
 <section class="category" id="vac">
@@ -578,43 +584,43 @@ footer a{color:var(--gold2)}
 <div class="org-name">האגודה למלחמה בסרטן — כפר ילדים אורלנדו</div>
 <div class="org-detail">שליחת ילדים במצב מחלה מתקדם ומשפחותיהם לחופשה שנתית בכפר הילדים באורלנדו, ארה"ב.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים במצב מחלה מתקדם. פנייה למחלקת שיקום ותמיכה, טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים במצב מחלה מתקדם. פנייה למחלקת שיקום ותמיכה, טל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">להושיט יד — "טיול החלומות" לאורלנדו</div>
 <div class="org-detail">ילדים חולי סרטן ומשפחותיהם יוצאים לטיול חלומות שנתי, לרוב לאורלנדו.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 03-9090882.</div></div>
+<a class="org-link" href="https://l-yad.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 03-9090882.</div></div>
 <div class="org-card">
 <div class="org-name">זכרון מנחם — מחנות נופש</div>
 <div class="org-detail">מחנות נופש שנתיים בחופשות החורף, האביב והקיץ. ילדים מוזמנים מ-12 בתי חולים בארץ. גם מחנות למבוגרים צעירים בגילאי 20–30.</div>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים ולצעירים שחלו במחלה המטו-אונקולוגית, מוזמנים דרך 12 בתי החולים המשתתפים. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים ולצעירים שחלו במחלה המטו-אונקולוגית, מוזמנים דרך 12 בתי החולים המשתתפים. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 <div class="org-card">
 <div class="org-name">בית נתן — "מרגוע"</div>
 <div class="org-detail">תיווך צימרים לזוגות ולמשפחות לחופשת שיקום — הזדמנות להתרענן ולהטעין מצברים בתקופה מתישה.</div>
 <span class="age-tag">מבוגרים</span>
-<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לזוגות ומשפחות המטופלים במסגרת בית נתן. פנייה: טל' 02-644-6052.</div></div>
+<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לזוגות ומשפחות המטופלים במסגרת בית נתן. פנייה: טל' 02-644-6052.</div></div>
 <div class="org-card">
 <div class="org-name">לתת תקווה</div>
 <div class="org-detail">מחנות נופש והבראה לילדים חולים כחלק ממערך התמיכה הכולל.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 077-9863279.</div></div>
+<a class="org-link" href="https://www.latettikva.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 077-9863279.</div></div>
 <div class="org-card">
 <div class="org-name">זיכרון מנחם — חופשות משפחתיות</div>
 <div class="org-detail">חופשות משפחתיות וימי כיף לילדים חולים ומשפחותיהם.</div>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 <div class="org-card">
 <div class="org-name">רפא נא — נופש מרפא</div>
 <div class="org-detail">נופש זוגי או משפחתי חינם של יום-יומיים בצימרים ומלונות שתרמו את מקומותיהם הפנויים. הוקמה 2014. הזכאות: מי שבטיפול אונקולוגי כיום, או שסיים טיפולים בשנה האחרונה. פועלת עם כל קופות החולים, ללא הבדל דת, מגדר או גיל.</div>
 <span class="free-tag">ללא תשלום</span><span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://www.refanah.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תנאי הזכאות (לפי אתר העמותה): מי שנמצא כיום בטיפול אונקולוגי, או שסיים טיפולים ב-12 החודשים האחרונים. ללא הבדל דת, מגדר או גיל. בדיקת זכאות והרשמה: ישירות דרך כפתור "בדיקת זכאות והרשמה" באתר refanah.org.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תנאי הזכאות (לפי אתר העמותה): מי שנמצא כיום בטיפול אונקולוגי, או שסיים טיפולים ב-12 החודשים האחרונים. ללא הבדל דת, מגדר או גיל. בדיקת זכאות והרשמה: ישירות דרך כפתור "בדיקת זכאות והרשמה" באתר refanah.org.</div></div><div class="org-card">
 <div class="org-name">עזר מציון — מחנות קיץ למשפחה</div>
 <div class="org-detail">כ-10 מחנות קיץ בשנה לכ-1,300 ילדים, כולל מסלול ייעודי לילדים ולהורים חולי סרטן ולמשפחותיהם, בליווי רפואי מלא.</div>
 <span class="age-tag">ילדים ומשפחות</span>
 <a class="org-link" href="https://ezermizion.org/summer-camp-program/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div></div>
 </section>
 <!-- 6. דיור ואירוח -->
 <section class="category" id="housing">
@@ -630,28 +636,28 @@ footer a{color:var(--gold2)}
 <div class="org-name">עזר מציון — בית אורנית (פתח תקווה)</div>
 <div class="org-detail">מלונית לחולי סרטן ומשפחותיהם הנמצאים בטיפול. לינה, אוכל ופעילויות. ניקיון ברמה גבוהה לחולים עם מערכת חיסונית חלשה. באתר: 26 סוויטות, חדר אוכל, מגרש משחקים, מרכז שיקום ובית כנסת, וסדנת אמנות טיפולית קבועה.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אירוח חינם (26 סוויטות) לחולי סרטן ומשפחותיהם המטופלים במרכזים הרפואיים באזור המרכז. ההפניה מתבצעת בדרך כלל דרך צוות בית החולים המטפל. לא פורסם קריטריון כלכלי - פונים למרכז ההפניות: טל' 03-9277777 או *2236, לבדיקת זמינות ותיאום.</div></div>
+<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">אירוח חינם (26 סוויטות) לחולי סרטן ומשפחותיהם המטופלים במרכזים הרפואיים באזור המרכז. ההפניה מתבצעת בדרך כלל דרך צוות בית החולים המטפל. לא פורסם קריטריון כלכלי - פונים למרכז ההפניות: טל' 03-9277777 או *2236, לבדיקת זמינות ותיאום.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה למלחמה בסרטן — המעון ע"ש צ'ארלס קלור</div>
 <div class="org-detail">אירוח בפנסיון מלא לחולי סרטן המטופלים במרכז רפואי ומתגוררים רחוק ממקום הטיפול.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לחולים המתגוררים הרחק ממרכז הארץ, המטופלים במכון אונקולוגי במרכז. בהגעה יש להביא טופס 17 (התחייבות לתשלום) מקופת החולים. תיאום ופרטים ישירות מול מעון קלור: טל' 03-5721623/4.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לחולים המתגוררים הרחק ממרכז הארץ, המטופלים במכון אונקולוגי במרכז. בהגעה יש להביא טופס 17 (התחייבות לתשלום) מקופת החולים. תיאום ופרטים ישירות מול מעון קלור: טל' 03-5721623/4.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים — מלונית למשפחות</div>
 <div class="org-detail">מלונית למשפחות של ילדים חולי סרטן המטופלים במחלקה האונקולוגית — לינה, אוכל ופעילויות.</div>
 <span class="age-tag">משפחות ילדים חולים</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד למשפחות ילדים המטופלים במחלקה האונקולוגית הרלוונטית. פנייה דרך רכז/ת התמיכה בבית החולים או אתר gdolim.org.il.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד למשפחות ילדים המטופלים במחלקה האונקולוגית הרלוונטית. פנייה דרך רכז/ת התמיכה בבית החולים או אתר gdolim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">זיכרון מנחם — מרכז אירוח</div>
 <div class="org-detail">מרכז אירוח למשפחות ילדים חולי סרטן. שהייה נוחה לצד בית החולים.</div>
 <span class="age-tag">0–25 ומשפחות</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 <div class="org-card">
 <div class="org-name">מלונית לב ח"ש</div>
 <div class="org-detail">מלונית למשפחות של ילדים חולי סרטן המאושפזים במחלקה האונקולוגית — לינה, אוכל ופעילויות. כולל תכנית "נשארים בעניינים" — תמיכה לימודית, רגשית וחברתית לאחים הגדלים בצל המחלה.</div>
 <span class="age-tag">ילדים ומשפחות</span>
 <a class="org-link" href="https://levchash.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועדת בעיקר למשפחות ילדים המטופלים בבית חולים רמב"ם בחיפה (המלונית ממוקמת בסמוך). אתר רשמי: levchash.co.il.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועדת בעיקר למשפחות ילדים המטופלים בבית חולים רמב"ם בחיפה (המלונית ממוקמת בסמוך). אתר רשמי: levchash.co.il.</div></div></div>
 </section>
 <!-- 7. הסעות -->
 <section class="category" id="transport">
@@ -667,44 +673,44 @@ footer a{color:var(--gold2)}
 <div class="org-name">עזר מציון</div>
 <div class="org-detail">נסיעות נוחות וללא עלות לטיפולים כחלק ממעטפת הסיוע לחולי סרטן — כ-20 אמבולנסים עם צוותי חובשים ורשת נהגים מתנדבים, כולל נסיעות שאינן רפואיות (אירועים משפחתיים) ותוכנית "הגשמת משאלה".</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הסעות בתיאום מראש על ידי מתנדבים. תיאום: טל' 03-6144611 או 03-9049990.</div></div>
+<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הסעות בתיאום מראש על ידי מתנדבים. תיאום: טל' 03-6144611 או 03-9049990.</div></div>
 <div class="org-card">
 <div class="org-name">בית נתן — ליווי לטיפול יום</div>
 <div class="org-detail">מתנדבות מלוות חולות לטיפולי יום בבית חולים שערי צדק, מקלות על בדידות, מתח ושעמום בשעות הטיפול.</div>
 <span class="age-tag">נשים</span>
-<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מוגבל לחולות המטופלות בבית חולים שערי צדק בירושלים בלבד. פנייה: טל' 02-644-6052.</div></div>
+<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מוגבל לחולות המטופלות בבית חולים שערי צדק בירושלים בלבד. פנייה: טל' 02-644-6052.</div></div>
 <div class="org-card">
 <div class="org-name">המעגל של ג'רמי</div>
 <div class="org-detail">הסעות משפחות לאירועי תמיכה ופעילויות.</div>
 <span class="age-tag">ילדים ומשפחות</span>
-<a class="org-link" href="http://www.jeremyscircle.org/he_IL/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 054-975-0130 או info@jeremyscircle.org.</div></div>
+<a class="org-link" href="https://www.jeremyscircle.org/he_IL/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 054-975-0130 או info@jeremyscircle.org.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה למלחמה בסרטן</div>
 <div class="org-detail">ייעוץ זכויות להורים לילדים חולים: קידום תווי רכב נכה ועזרה בנגישות טיפולים.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ייעוץ להורים לילדים חולים בנושא קידום תווי חניה לנכה ונגישות טיפולים. פנייה למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ייעוץ להורים לילדים חולים בנושא קידום תווי חניה לנכה ונגישות טיפולים. פנייה למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">דרכי מרים</div>
 <div class="org-detail">הסעת חולי סרטן באזור ירושלים מביתם לבית החולים וחזרה — בהתנדבות.</div>
 <span class="free-tag">ללא תשלום</span><span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://darcheimiriam.org.il" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הסעות בהתנדבות, מוגבל לאזור ירושלים בלבד. פנייה: טל' 077-414-7777.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הסעות בהתנדבות, מוגבל לאזור ירושלים בלבד. פנייה: טל' 077-414-7777.</div></div><div class="org-card">
 <div class="org-name">עזר מציון — מוקד הסעות ארצי</div>
 <div class="org-detail">הסעות לטיפולים רפואיים דרך המוקד הארצי של העמותה.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 073-2477777 (8:00–23:00)</div>
-<a class="org-link" href="https://www.ami.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש להתקשר למוקד הארצי ביום הנסיעה עצמו לבירור זמינות, בין השעות 8:00–23:00. השירות ניתן ללא עלות, וכולל גם נסיעות שאינן רפואיות ותוכנית "הגשמת משאלה" למקרים מתאימים.</div></div><div class="org-card">
+<a class="org-link" href="https://www.ami.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">יש להתקשר למוקד הארצי ביום הנסיעה עצמו לבירור זמינות, בין השעות 8:00–23:00. השירות ניתן ללא עלות, וכולל גם נסיעות שאינן רפואיות ותוכנית "הגשמת משאלה" למקרים מתאימים.</div></div><div class="org-card">
 <div class="org-name">רפואה ושמחה</div>
 <div class="org-detail">קבוצות מתנדבים המסיעים חולים לטיפולים רפואיים בכל הארץ.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 02-8002000 (א'–ה' 7:00–23:00, ו'/ערבי חג 7:00–12:00 שלוחה 2)</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=רפואה+ושמחה+הסעות+חולים" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית לתיאום הסעה מראש.</div></div><div class="org-card">
+<a class="org-link-google org-link" href="https://www.google.com/search?q=רפואה+ושמחה+הסעות+חולים" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית לתיאום הסעה מראש.</div></div><div class="org-card">
 <div class="org-name">עזר לחיים</div>
 <div class="org-detail">הסעות לטיפולים בירושלים ובמרכז הארץ, בתוך העיר בלבד.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 03-3730440</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=עזר+לחיים+הסעות+ירושלים" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. הסעות בתוך העיר בלבד באזורי ירושלים והמרכז. פנייה טלפונית לתיאום.</div></div><div class="org-card">
+<a class="org-link-google org-link" href="https://www.google.com/search?q=עזר+לחיים+הסעות+ירושלים" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. הסעות בתוך העיר בלבד באזורי ירושלים והמרכז. פנייה טלפונית לתיאום.</div></div><div class="org-card">
 <div class="org-name">תכלית — הסעות לטיפולים</div>
 <div class="org-detail">רשת של כ-1,000 מתנדבים המבצעת הסעות לחולים ומלווים לטיפולים ברחבי הארץ, כ-100 הסעות ביום.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 1800-200-606</div>
-<a class="org-link" href="https://www.tachlit.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה טלפונית לתיאום הסעה מראש.</div></div></div>
+<a class="org-link" href="https://www.tachlit.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה טלפונית לתיאום הסעה מראש.</div></div></div>
 </section>
 <!-- 7.5 ארוחות חמות -->
 <section class="category" id="meals">
@@ -720,42 +726,42 @@ footer a{color:var(--gold2)}
 <div class="org-name">אש"ל חב"ד</div>
 <div class="org-detail">ארוחות חמות במחיר עלות בתוך ירושלים — באיסוף עצמי או במשלוח עד הבית.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 02-627-3444</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=אשל+חבד+ירושלים+ארוחות+חמות" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. מוגבל לתוך ירושלים. פנייה טלפונית להזמנה.</div></div>
+<a class="org-link-google org-link" href="https://www.google.com/search?q=אשל+חבד+ירושלים+ארוחות+חמות" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. מוגבל לתוך ירושלים. פנייה טלפונית להזמנה.</div></div>
 <div class="org-card">
 <div class="org-name">משען לחולה</div>
 <div class="org-detail">ארוחות חמות במחיר עלות, במשלוח עד הבית — באזור ירושלים בלבד.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 02-6402900 / 1800-20-40-20</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=משען+לחולה+ירושלים+ארוחות" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. מוגבל לאזור ירושלים. פנייה טלפונית להזמנה.</div></div>
+<a class="org-link-google org-link" href="https://www.google.com/search?q=משען+לחולה+ירושלים+ארוחות" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. מוגבל לאזור ירושלים. פנייה טלפונית להזמנה.</div></div>
 <div class="org-card">
 <div class="org-name">יד טובה</div>
 <div class="org-detail">ארוחות חמות במשלוח עד הבית בעלות סמלית, ברוב חלקי הארץ.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 02-5001825 / 02-5716500</div>
-<a class="org-link-google org-link" href="https://www.google.com/search?q=יד+טובה+ארוחות+חמות" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית להזמנה ולבירור זמינות באזור מגוריכם.</div></div>
+<a class="org-link-google org-link" href="https://www.google.com/search?q=יד+טובה+ארוחות+חמות" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא אותר אתר רשמי מאומת בבדיקה שלנו. פנייה טלפונית להזמנה ולבירור זמינות באזור מגוריכם.</div></div>
 <div class="org-card">
 <div class="org-name">עזר מציון — ארוחות חמות</div>
 <div class="org-detail">ארוחות חמות, בדרך כלל ברמה השכונתית-קהילתית ולא כשירות ארצי אחיד. לפי אתר העמותה קיימת גם תוכנית ארצית רחבה (מעל 500,000 ארוחות בשנה למשפחות מאושפזים, כולל "המטבח של לוטי" בירושלים) — כדאי לבדוק גם מול המוקד הארצי, לא רק מול הרכזת המקומית.</div>
-<a class="org-link" href="https://www.ami.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הזמינות משתנה לפי שכונה/סניף. יש לבדוק מול הרכזת המקומית או הסניף האזורי הקרוב אם השירות פעיל באזורכם.</div></div>
+<a class="org-link" href="https://www.ami.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הזמינות משתנה לפי שכונה/סניף. יש לבדוק מול הרכזת המקומית או הסניף האזורי הקרוב אם השירות פעיל באזורכם.</div></div>
 <div class="org-card">
 <div class="org-name">נולדת לנצח (Born2Win)</div>
 <div class="org-detail">מתנדבים מבשלים ומספקים ארוחות חמות ביתיות למשפחות חולי סרטן, ברוב חלקי הארץ — כולל גם חלוקת מארזי חגים, חלוקה ישירות במחלקות האונקולוגיות, ואירועי קהילה. עלות: כ-240 ₪ לחודש. נכון לבדיקתנו, ללא כשרות מהודרת.</div>
 <span class="specific-tag">חולי סרטן בלבד</span>
-<a class="org-link" href="https://born2win.org.il/family-registration/" rel="noopener noreferrer" target="_blank">🔗 להרשמה כמשפחה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הרשמה דרך טופס מקוון בדף ההרשמה למשפחות באתר born2win.org.il. טל' 052-2229135 / 050-2707111, מייל info@born2win.org.il.</div></div>
+<a class="org-link" href="https://born2win.org.il/family-registration/" rel="noopener noreferrer" target="_blank">🔗 להרשמה כמשפחה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הרשמה דרך טופס מקוון בדף ההרשמה למשפחות באתר born2win.org.il. טל' 052-2229135 / 050-2707111, מייל info@born2win.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">נתינה לאחר</div>
 <div class="org-detail">ארוחות שבת בחינם (מנות ביתיות או מארזי מזון), כולל שינוע עד הבית — למשפחות עם קושי כלכלי בלבד. פעילות ארצית, בכ-22 סניפים קהילתיים בצפון, במרכז ובדרום. יש להודיע עד יום שלישי בשבוע.</div>
 <span class="free-tag">ללא תשלום</span>
-<a class="org-link" href="https://netinalahaher.org.il/homepage/community/" rel="noopener noreferrer" target="_blank">🔗 לרשימת הרכזים האזוריים</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד למשפחות עם בעיה כלכלית בלבד. יש לבדוק באתר איזה רכז/ה אזורי/ת פעיל/ה באזורכם — בירושלים: אודל, טל' 052-8333602. יש להודיע עד יום שלישי לפני השבת המבוקשת.</div></div>
+<a class="org-link" href="https://netinalahaher.org.il/homepage/community/" rel="noopener noreferrer" target="_blank">🔗 לרשימת הרכזים האזוריים</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד למשפחות עם בעיה כלכלית בלבד. יש לבדוק באתר איזה רכז/ה אזורי/ת פעיל/ה באזורכם — בירושלים: אודל, טל' 052-8333602. יש להודיע עד יום שלישי לפני השבת המבוקשת.</div></div>
 <div class="org-card">
 <div class="org-name">תכלית — סלי מזון</div>
 <div class="org-detail">סלי מזון שבועיים ושוברים למסעדות — כל מקרה נבחן לגופו.</div>
 <div class="org-detail" style="margin-top:6px;font-size:0.8rem;color:var(--ink-muted)">📞 *6031</div>
-<a class="org-link" href="https://www.tachlit.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה טלפונית ל-*6031 לבירור זכאות, כל מקרה נבחן לגופו.</div></div>
+<a class="org-link" href="https://www.tachlit.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה טלפונית ל-*6031 לבירור זכאות, כל מקרה נבחן לגופו.</div></div>
 <div class="org-card">
 <div class="org-name">דרכי מרים — ארוחות ערב לילדים מאושפזים</div>
 <div class="org-detail">מתנדבים יוצאים מדי ערב ומביאים ארוחת ערב לילדים חולים המאושפזים ולבני משפחתם — ניתן להזמין כל סוג אוכל, מבשר ועד סושי. לעיתים זו הארוחה המרכזית היחידה של המשפחה באותו יום.</div>
 <span class="age-tag">ילדים</span>
 <a class="org-link" href="https://darcheimiriam.org.il/%d7%90%d7%a8%d7%95%d7%97%d7%95%d7%aa-%d7%a2%d7%a8%d7%91-%d7%9c%d7%99%d7%9c%d7%93%d7%99%d7%9d-%d7%94%d7%97%d7%95%d7%9c%d7%99%d7%9d/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסמו קריטריונים מדויקים או אזור שירות באתר. לבירור זמינות יש לפנות טלפונית: 077-414-7777.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לא פורסמו קריטריונים מדויקים או אזור שירות באתר. לבירור זמינות יש לפנות טלפונית: 077-414-7777.</div></div></div>
 </section>
 <!-- 8. פאות וטיפוח -->
 <section class="category" id="appearance">
@@ -772,28 +778,28 @@ footer a{color:var(--gold2)}
 <div class="org-detail">פאות בחינם לחולות סרטן. הכוונה, ייעוץ, התאמה וטיפול שוטף. סניפים ובתי חולים ברחבי הארץ. כולל מספרות התנדבותיות.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">נשים</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%A2%D7%9E%D7%95%D7%AA%D7%AA%20%D7%A4%D7%9C%D7%90%20%D7%A4%D7%90%D7%94%20%D7%9C%D7%9B%D7%9C%20%D7%90%D7%99%D7%A9%D7%94%20%D7%97%D7%95%D7%9C%D7%95%D7%AA%20%D7%A1%D7%A8%D7%98%D7%9F" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לפי אתר העמותה: הפאה ניתנת לכל חולת סרטן בטיפולים כימותרפיים - ללא בדיקת מצב כלכלי כלל. פונים ישירות למספרת העמותה הקרובה (בבתי חולים או בסניפים ברחבי הארץ) - פרטים ותיאום דרך amutapele.com או טל' 054-4575901.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%A2%D7%9E%D7%95%D7%AA%D7%AA%20%D7%A4%D7%9C%D7%90%20%D7%A4%D7%90%D7%94%20%D7%9C%D7%9B%D7%9C%20%D7%90%D7%99%D7%A9%D7%94%20%D7%97%D7%95%D7%9C%D7%95%D7%AA%20%D7%A1%D7%A8%D7%98%D7%9F" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">לפי אתר העמותה: הפאה ניתנת לכל חולת סרטן בטיפולים כימותרפיים - ללא בדיקת מצב כלכלי כלל. פונים ישירות למספרת העמותה הקרובה (בבתי חולים או בסניפים ברחבי הארץ) - פרטים ותיאום דרך amutapele.com או טל' 054-4575901.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה למלחמה בסרטן — "להיראות טוב, להרגיש טוב יותר"</div>
 <div class="org-detail">קוסמטיקאיות, מאפרות, פאניות וספרים מטפלים בהתנדבות בחולי סרטן במכונים האונקולוגיים, בסניפים, בקהילה ובהוספיס. גם השאלת פאות.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סדנאות טיפוח בהתנדבות במכונים אונקולוגיים ובסניפי האגודה - פתוח לכל מטופל/ת. נרשמים דרך הסניף/המכון שבו מטופלים, או טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">סדנאות טיפוח בהתנדבות במכונים אונקולוגיים ובסניפי האגודה - פתוח לכל מטופל/ת. נרשמים דרך הסניף/המכון שבו מטופלים, או טל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">הדדי</div>
 <div class="org-detail">השאלה ורכישה של פאות במרכז בירושלים, לצד שירותי תמיכה נוספים.</div>
 <span class="specific-tag">סרטן השד</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">השאלה או רכישה דרך "בנק פיאות" בירושלים. פנייה: טל' 072-2432333 או מייל hadadi.israel@gmail.com.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">השאלה או רכישה דרך "בנק פיאות" בירושלים. פנייה: טל' 072-2432333 או מייל hadadi.israel@gmail.com.</div></div>
 <div class="org-card">
 <div class="org-name">בית אידי מעגן</div>
 <div class="org-detail">שירות התאמת פאות לחולי סרטן באזור הדרום.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.maagan-center.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">שירות התאמת פאות באזור הדרום. פנייה: טל' 08-6490802.</div></div>
+<a class="org-link" href="https://www.maagan-center.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">שירות התאמת פאות באזור הדרום. פנייה: טל' 08-6490802.</div></div>
 <div class="org-card">
 <div class="org-name">זיכרון מנחם</div>
 <div class="org-detail">מענקים לפאות לילדים ונוער חולי סרטן.</div>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">בחינם לילדים/נוער עד גיל 25 החולים במחלה המטו-אונקולוגית ונמצאים בטיפול אקטיבי. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">בחינם לילדים/נוער עד גיל 25 החולים במחלה המטו-אונקולוגית ונמצאים בטיפול אקטיבי. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 </div>
 </section>
 <!-- 9. שיקום גופני -->
@@ -810,34 +816,34 @@ footer a{color:var(--gold2)}
 <div class="org-name">האגודה למלחמה בסרטן — שיקום אונקולוגי</div>
 <div class="org-detail">תוכנית שיקום אונקולוגי, פעילות גופנית לחולי סרטן. גם שירות "חיים עם סטומה", ייעוץ תזונתי, ייעוץ בנושא מיניות ודימוי גוף.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תוכנית מובנית: 3 חודשים, 24 מפגשים של 50 דקות (פעמיים בשבוע), בהנחיית פיזיותרפיסטית שיקומית מומחית - מיועדת למחלימים. להרשמה: מחלקת שיקום ורווחה, טל' 03-5721678 או shikum@cancer.org.il.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">תוכנית מובנית: 3 חודשים, 24 מפגשים של 50 דקות (פעמיים בשבוע), בהנחיית פיזיותרפיסטית שיקומית מומחית - מיועדת למחלימים. להרשמה: מחלקת שיקום ורווחה, טל' 03-5721678 או shikum@cancer.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה למלחמה בסרטן — מרכזי "חזקים ביחד"</div>
 <div class="org-detail">פעילויות גוף-נפש ופנאי: יוגה, צ'י קונג, פלדנקרייז ועוד — בסניפים ברחבי הארץ.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ללא תשלום, פתוח לכל חולה/מחלים - נרשמים בסניף האזורי הקרוב.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ללא תשלום, פתוח לכל חולה/מחלים - נרשמים בסניף האזורי הקרוב.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה למלחמה בסרטן — שיקום נוירו-פסיכולוגי</div>
 <div class="org-detail">שיקום והשילוב של ילדים מחלימים מגידולי מוח בחזרה לשגרת חיים במשפחה, בבית הספר ובחברה.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים מחלימים מגידולי מוח באופן ספציפי. פנייה למחלקת שיקום ותמיכה, טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לילדים מחלימים מגידולי מוח באופן ספציפי. פנייה למחלקת שיקום ותמיכה, טל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">חלאסרטן — חוזרים לעבודה</div>
 <div class="org-detail">תכנית שיקום תעסוקתי לצעירים מחלימים: בשיתוף מכללת גל וביטוח לאומי — מפגשים, סדנאות, התנסויות, חשיפה לתחומי תוכן ודיגיטל ("חלאסטק"), סטיילינג וצילומי פרופיל לחזרה לשוק העבודה.</div>
 <span class="age-tag">צעירים מחלימים</span>
 <a class="org-link" href="https://www.stop-cancer.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר חלאסרטן</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לחולים/מחלימים צעירים בגילאי 18–45. ההתחברות בד"כ דרך רכז/ת חלאסרטן הפוגש/ת חולים באשפוז יום בבתי החולים המשתתפים, או הצטרפות לקהילה ישירות דרך אתר stop-cancer.co.il.</div></div><div class="org-card">
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד לחולים/מחלימים צעירים בגילאי 18–45. ההתחברות בד"כ דרך רכז/ת חלאסרטן הפוגש/ת חולים באשפוז יום בבתי החולים המשתתפים, או הצטרפות לקהילה ישירות דרך אתר stop-cancer.co.il.</div></div><div class="org-card">
 <div class="org-name">יד שרה — השאלת ציוד רפואי</div>
 <div class="org-detail">השאלת ציוד רפואי לבית לתקופת המחלה וההחלמה: מיטות סיעודיות, כיסאות גלגלים, מכשירי הנשמה וחמצן, הליכונים ואביזרי בטיחות לאמבטיה. גם מרכזי שיקום יום להחלמה שלאחר ניתוח או אשפוז, מוקד קריאה לחירום 24/7 והסעות נגישות. כ-120 סניפים ברחבי הארץ.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.yadsarah.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכלל הציבור ללא תלות באבחנה ספציפית — כולל חולי סרטן הזקוקים לציוד בזמן הטיפולים או ההחלמה. פנייה לסניף הקרוב למקום המגורים או למוקד הארצי *6444 / 02-644-4444. מומלץ לברר מראש מול הסניף עלויות/פיקדון לפי סוג הציוד, שאינם מפורטים באופן אחיד באתר הארצי.</div></div><div class="org-card">
+<a class="org-link" href="https://www.yadsarah.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכלל הציבור ללא תלות באבחנה ספציפית — כולל חולי סרטן הזקוקים לציוד בזמן הטיפולים או ההחלמה. פנייה לסניף הקרוב למקום המגורים או למוקד הארצי *6444 / 02-644-4444. מומלץ לברר מראש מול הסניף עלויות/פיקדון לפי סוג הציוד, שאינם מפורטים באופן אחיד באתר הארצי.</div></div><div class="org-card">
 <div class="org-name">עזר מציון — השאלת ציוד רפואי</div>
 <div class="org-detail">השאלת ציוד רפואי וסיעודי — כ-80,000 פריטים בשנה ברחבי הארץ, כולל מרכז השאלת מכשירי תקשורת (Speech Generating Devices) ייחודי במזרח התיכון. תקופת השאלה סטנדרטית: 6 חודשים.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://ezermizion.org/medical-equipment-loan/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות של עזר מציון: טל' 03-9277777 או *2236.</div></div></div>
 </section>
 <!-- 11. קווי סיוע -->
 <section class="category" id="hotline">
@@ -854,28 +860,28 @@ footer a{color:var(--gold2)}
 <div class="org-detail">קו מידע ותמיכה טלפוני לכל חולה בכל סוג סרטן, לבני משפחה ולמקורבים. מוסמך ומקצועי.</div>
 <span class="free-tag">ללא תשלום</span>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">שירות חינם, ימים א'-ה' 8:00–16:00, טל' 03-5721608 או info@cancer.org.il. פתוח לכל חולה ובן משפחה ללא תנאי סף - נדרשת רק פנייה טלפונית.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">שירות חינם, ימים א'-ה' 8:00–16:00, טל' 03-5721608 או info@cancer.org.il. פתוח לכל חולה ובן משפחה ללא תנאי סף - נדרשת רק פנייה טלפונית.</div></div>
 <div class="org-card">
 <div class="org-name">אחת מתשע — קו חם</div>
 <div class="org-detail">התייעצות ותמיכה לחולות סרטן השד וקרוביהן. מוסמך מדי יום על-ידי מתנדבות שהחלימו מסרטן שד.</div>
 <span class="specific-tag">סרטן השד</span>
 <span class="age-tag">נשים</span>
-<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל חולת סרטן שד ובני משפחתה, ללא תנאי סף. טל' 03-6021717.</div></div>
+<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל חולת סרטן שד ובני משפחתה, ללא תנאי סף. טל' 03-6021717.</div></div>
 <div class="org-card">
 <div class="org-name">אחת מתשע — "לצדך"</div>
 <div class="org-detail">ליווי אישי פנים-אל-פנים: מפגשים אישיים בין חולת סרטן למתנדבת מחלימה שעברה הכשרה.</div>
 <span class="specific-tag">סרטן השד</span>
-<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נרשמים דרך "מערך ליווי ותמיכה" באתר onein9.org.il/im-coping/by-your-side, או בטלפון 03-6021717. רכזת הליווי מתאימה את המלווה האישי לפי הצרכים הספציפיים של הפונה.</div></div>
+<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">נרשמים דרך "מערך ליווי ותמיכה" באתר onein9.org.il/im-coping/by-your-side, או בטלפון 03-6021717. רכזת הליווי מתאימה את המלווה האישי לפי הצרכים הספציפיים של הפונה.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים — קו סיוע</div>
 <div class="org-detail">קו סיוע ייעודי לילדים חולי סרטן ומשפחותיהם, כולל בצל מצבי חירום.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מספר הקו הישיר לא אותר בוודאות בחיפוש - מומלץ לפנות דרך אתר gdolim.org.il לקבלת פרטי הקו העדכניים.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מספר הקו הישיר לא אותר בוודאות בחיפוש - מומלץ לפנות דרך אתר gdolim.org.il לקבלת פרטי הקו העדכניים.</div></div>
 <div class="org-card">
 <div class="org-name">האגודה למלחמה בסרטן — ליווי חולות שד</div>
 <div class="org-detail">מתנדבות שהתמודדו עם סרטן שד מלוות מתמודדות חדשות. מותאמות בגיל, סוג טיפול ושפה. גם ליווי לצד חולות גרורתיות.</div>
 <span class="specific-tag">סרטן השד</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
 </div>
 </section>
 <!-- 12. בני משפחה -->
@@ -892,37 +898,37 @@ footer a{color:var(--gold2)}
 <div class="org-name">האגודה למלחמה בסרטן</div>
 <div class="org-detail">קבוצות תמיכה לבני זוג, לזוגות, לבני משפחה מלווים. הדרכת הורים לילדים חולים. "שמחת חיה" לבני נוער שאיבדו הורה לסרטן.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ללא תשלום, פתוח לבני משפחה ומלווים - נרשמים בטל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">ללא תשלום, פתוח לבני משפחה ומלווים - נרשמים בטל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">הדדי</div>
 <div class="org-detail">קבוצות תמיכה לבני זוג של חולות שד, לילדי החולות ולבני משפחה נוספים.</div>
 <span class="specific-tag">משפחות חולות שד</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 072-2432333.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 072-2432333.</div></div>
 <div class="org-card">
 <div class="org-name">המעגל של ג'רמי</div>
 <div class="org-detail">תמיכה ספציפית לילדים הגדלים במשפחות בהן הורה חולה בסרטן.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="http://www.jeremyscircle.org/he_IL/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל ילד/נער שגדל במשפחה בה הורה/קרוב חלה בסרטן. פנייה: טל' 054-975-0130 או info@jeremyscircle.org.</div></div>
+<a class="org-link" href="https://www.jeremyscircle.org/he_IL/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל ילד/נער שגדל במשפחה בה הורה/קרוב חלה בסרטן. פנייה: טל' 054-975-0130 או info@jeremyscircle.org.</div></div>
 <div class="org-card">
 <div class="org-name">גישה לחיים</div>
 <div class="org-detail">שירותי תמיכה לחולים ולבני משפחותיהם במצבי חולי ואובדן.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%92%D7%99%D7%A9%D7%94%20%D7%9C%D7%97%D7%99%D7%99%D7%9D%20%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%97%D7%95%D7%9C%D7%99%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז התמיכה הראשי: טל' 02-6310803.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%92%D7%99%D7%A9%D7%94%20%D7%9C%D7%97%D7%99%D7%99%D7%9D%20%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%97%D7%95%D7%9C%D7%99%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז התמיכה הראשי: טל' 02-6310803.</div></div>
 <div class="org-card">
 <div class="org-name">זכרון מנחם</div>
 <div class="org-detail">תמיכה הוליסטית להורים ובני משפחה של ילדים חולים. מרכז אירוח למשפחות.</div>
 <span class="age-tag">משפחות 0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד למשפחות ילדים/צעירים 0–25 עם מחלה המטו-אונקולוגית. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">מיועד למשפחות ילדים/צעירים 0–25 עם מחלה המטו-אונקולוגית. פנייה: טל' 02-6433001 או info@zichron.org.</div></div>
 <div class="org-card">
 <div class="org-name">בית נתן</div>
 <div class="org-detail">קבוצות תמיכה לזוגות בהם אחד מבני הזוג חולה. ביקורי מתנדבות בבית ובהוספיס לחולים קשים.</div>
 <span class="age-tag">מבוגרים</span>
-<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-644-6052.</div></div>
+<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-644-6052.</div></div>
 <div class="org-card">
 <div class="org-name">עזר מציון</div>
 <div class="org-detail">תמיכה משפחתית כוללת: עידוד, ליווי ומשאבים לכל בני המשפחה — כולל עובדים סוציאליים של עזר מציון הנמצאים במחלקות האונקולוגיה עצמן (תל השומר, איכילוב, שניידר, רמב"ם וסורוקה), ומוקד הכוונה רפואית והפניות לרופאים מומחים (כ-100 פניות ביום).</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות: טל' 03-9277777 או *2236.</div></div>
+<a class="org-link" href="https://www.ami.org.il/communities/cancer-patients" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז ההפניות: טל' 03-9277777 או *2236.</div></div>
 </div>
 </section>
 <!-- 13. טיפול תומך והוספיס -->
@@ -939,17 +945,17 @@ footer a{color:var(--gold2)}
 <div class="org-name">האגודה למלחמה בסרטן — ייעוץ סוף חיים</div>
 <div class="org-detail">שירות ייעוץ בנושא טיפול תומך וסוף החיים. ביקורי מתנדבות (תכנית "תומכים") בבית ובהוספיס לחולים במצב מתקדם.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">שירות חינם על ידי אחות פליאטיבית מומחית ועובדת סוציאלית מתחום הטיפול התומך. פנייה למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">שירות חינם על ידי אחות פליאטיבית מומחית ועובדת סוציאלית מתחום הטיפול התומך. פנייה למחלקת שיקום ותמיכה: טל' 03-5721678.</div></div>
 <div class="org-card">
 <div class="org-name">בית נתן — תכנית "תומכים"</div>
 <div class="org-detail">מתנדבות בעלות הכשרה מיוחדת מעניקות סיוע ותמיכה לחולים ולמשפחות בשלב מחלה מתקדמת — ביקורים בבית ובהוספיס.</div>
 <span class="age-tag">מבוגרים</span>
-<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-644-6052.</div></div>
+<a class="org-link" href="https://www.beitnatan.com/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 02-644-6052.</div></div>
 <div class="org-card">
 <div class="org-name">גישה לחיים</div>
 <div class="org-detail">תמיכה גם בנושא אובדן ואבל, לחולים ולמשפחותיהם.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%92%D7%99%D7%A9%D7%94%20%D7%9C%D7%97%D7%99%D7%99%D7%9D%20%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%97%D7%95%D7%9C%D7%99%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז התמיכה הראשי: טל' 02-6310803.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%92%D7%99%D7%A9%D7%94%20%D7%9C%D7%97%D7%99%D7%99%D7%9D%20%D7%90%D7%A8%D7%92%D7%95%D7%9F%20%D7%97%D7%95%D7%9C%D7%99%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%99%D7%A9%D7%A8%D7%90%D7%9C" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה למרכז התמיכה הראשי: טל' 02-6310803.</div></div>
 </div>
 </section>
 <!-- 14. סרטן ספציפי -->
@@ -966,39 +972,39 @@ footer a{color:var(--gold2)}
 <div class="org-name">אחת מתשע</div>
 <div class="org-detail">העמותה היחידה בישראל שמוקדשת אך ורק לחולות סרטן השד ובני משפחותיהן. מידע, תמיכה, ייעוץ, קו חם, מתנדבות מחלימות.</div>
 <span class="specific-tag">סרטן השד</span>
-<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל אישה עם אבחנת סרטן השד. טל' 03-6021717.</div></div>
+<a class="org-link" href="https://www.onein9.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פתוח לכל אישה עם אבחנת סרטן השד. טל' 03-6021717.</div></div>
 <div class="org-card">
 <div class="org-name">הדדי</div>
 <div class="org-detail">מרכז תמיכה בירושלים המוקדש לנשים עם סרטן השד.</div>
 <span class="specific-tag">סרטן השד</span>
-<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 072-2432333.</div></div>
+<a class="org-link org-link-google" href="https://www.google.com/search?q=%D7%94%D7%93%D7%93%D7%99%20%D7%9E%D7%A8%D7%9B%D7%96%20%D7%A1%D7%A8%D7%98%D7%9F%20%D7%A9%D7%93%20%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D" rel="noopener noreferrer" target="_blank">🔍 חפש בגוגל</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">פנייה: טל' 072-2432333.</div></div>
 <div class="org-card">
 <div class="org-name">אמ"ן — אגודה למיאלומה נפוצה</div>
 <div class="org-detail">קבוצות תמיכה, מפגשים חודשיים, מידע עדכני וקהילה למטופלי מיאלומה נפוצה ובני משפחותיהם. כנסים מקצועיים במרכזים רפואיים.</div>
 <span class="specific-tag">מיאלומה נפוצה</span>
-<a class="org-link" href="https://amen.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה למצטרפים חדשים ללא תנאי סף. פרטים באתר amen.org.il.</div></div>
+<a class="org-link" href="https://amen.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה למצטרפים חדשים ללא תנאי סף. פרטים באתר amen.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">עמותת חולי CML</div>
 <div class="org-detail">מפגשים חודשיים ופעילויות לחולי לויקמיה מילואידית כרונית.</div>
 <span class="specific-tag">CML — לויקמיה</span>
-<a class="org-link" href="http://www.cml.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה ללא תנאי סף - מפגשים דו-חודשיים; עדכונים על המפגש הקרוב ב"חלון החדשות" באתר cml.org.il.</div></div>
+<a class="org-link" href="https://www.cml.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה ללא תנאי סף - מפגשים דו-חודשיים; עדכונים על המפגש הקרוב ב"חלון החדשות" באתר cml.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">חלי"ל האור</div>
 <div class="org-detail">העמותה הגדולה בישראל המוקדשת לחולים במחלות סרטן הדם. מידע, תמיכה ועזרה לחולים ולמשפחותיהם.</div>
 <span class="specific-tag">סרטן הדם</span>
-<a class="org-link" href="https://www.halil.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה לחולי סרטן הדם (ולא רק) - קבוצות תמיכה בפייסבוק/וואטסאפ לפי סוג המחלה הספציפי, דרך אתר halil.org.il.</div></div>
+<a class="org-link" href="https://www.halil.co.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה לחולי סרטן הדם (ולא רק) - קבוצות תמיכה בפייסבוק/וואטסאפ לפי סוג המחלה הספציפי, דרך אתר halil.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">עמותת סרטן הערמונית (ע"ר)</div>
 <div class="org-detail">הגברת מודעות, מידע על דרכי טיפול ותמיכה לחולים חדשים ולמשפחותיהם.</div>
 <span class="specific-tag">סרטן הערמונית</span>
 <span class="age-tag">גברים</span>
-<a class="org-link" href="https://www.lwpc.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה - 4 קבוצות תמיכה ארציות (נפגשות פעם בחודש), פרטים בטל' 054-4570595, וכן פורום אינטרנטי אנונימי (אפשר לכתוב בכינוי בלבד) באתר lwpc.org.il.</div></div>
+<a class="org-link" href="https://www.lwpc.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה - 4 קבוצות תמיכה ארציות (נפגשות פעם בחודש), פרטים בטל' 054-4570595, וכן פורום אינטרנטי אנונימי (אפשר לכתוב בכינוי בלבד) באתר lwpc.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">סרקוגיסט — סרקומה וגיסט</div>
 <div class="org-detail">מידע, תמיכה וליווי לחולי סרקומה וגיסט (GIST) ובני משפחותיהם. קו חם 24/7, ימי עיון, מפגשי תמיכה חודשיים במלון קרלטון ת"א, וכנס שנתי.</div>
 <span class="age-tag">כל הגילאים</span>
 <a class="org-link" href="https://sarcogist.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a>
-<button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה לחולי סרקומה/גיסט - קו חם 24/7 בטל' 03-6002500 (חוזרים לכל פנייה בהקדם), ומפגשים חודשיים במלון קרלטון בתל אביב.</div></div></div>
+<button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">הצטרפות פתוחה לחולי סרקומה/גיסט - קו חם 24/7 בטל' 03-6002500 (חוזרים לכל פנייה בהקדם), ומפגשים חודשיים במלון קרלטון בתל אביב.</div></div></div>
 </section>
 <!-- 15. מחקר -->
 <section class="category" id="research">
@@ -1014,22 +1020,22 @@ footer a{color:var(--gold2)}
 <div class="org-name">האגודה למלחמה בסרטן</div>
 <div class="org-detail">מימון מחקר אונקולוגי, מימון הכשרה מקצועית לצוותים רפואיים, בניית ושיפוץ מרכזים רפואיים. מאגר המחקרים המגייסים בישראל בסרטן ילדים.</div>
 <span class="age-tag">כל הגילאים</span>
-<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו קריאה למלגות מחקר עבור חוקרים/רופאים ומוסדות רפואיים - אינה הטבה המיועדת לחולה בודד באופן ישיר. לפרטים על הגשת בקשות מחקר: אתר cancer.org.il.</div></div>
+<a class="org-link" href="https://www.cancer.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו קריאה למלגות מחקר עבור חוקרים/רופאים ומוסדות רפואיים - אינה הטבה המיועדת לחולה בודד באופן ישיר. לפרטים על הגשת בקשות מחקר: אתר cancer.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">עמותת חיים</div>
 <div class="org-detail">עמותת הבכורה בישראל לילדי סרטן (1984). מימון מחקר ופיתוח בהמטו-אונקולוגיה ילדים, קידום שיפור הטיפול הרפואי.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://www.hayim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו קריאה למימון מחקר עבור מוסדות/חוקרים - אינה הטבה המיועדת למשפחה בודדת. פרטים: hayim.org.il.</div></div>
+<a class="org-link" href="https://www.hayim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו קריאה למימון מחקר עבור מוסדות/חוקרים - אינה הטבה המיועדת למשפחה בודדת. פרטים: hayim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">גדולים מהחיים</div>
 <div class="org-detail">פעילות מול הכנסת לשינוי חוקתי וקידום מדיניות: סל בריאות, חינוך, בטחון תעסוקתי להורים. מסדרונות הכנסת והממשלה.</div>
 <span class="age-tag">ילדים</span>
-<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו פעילות מדיניות/חקיקה כללית - אינה הטבה אישית המוגשת כבקשה. פרטים: gdolim.org.il.</div></div>
+<a class="org-link" href="https://gdolim.org.il/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו פעילות מדיניות/חקיקה כללית - אינה הטבה אישית המוגשת כבקשה. פרטים: gdolim.org.il.</div></div>
 <div class="org-card">
 <div class="org-name">זכרון מנחם — גיוס תורמי דם</div>
 <div class="org-detail">מערכת ייחודית לגיוס תורמי דם ורכיבי דם עבור ילדים חולי סרטן: גיוס מראש, בדיקת סוג דם, התאמה מדויקת ומהירה.</div>
 <span class="age-tag">0–25</span>
-<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" onclick="toggleReq(this)" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו מערכת התנדבותית לתרומת דם (לא בקשת סיוע לחולה) - להצטרפות כתורם: טל' 02-6433001 או אתר zichron.org.</div></div>
+<a class="org-link" href="https://zichron.org/" rel="noopener noreferrer" target="_blank">🔗 לאתר העמותה</a><button aria-expanded="false" class="req-toggle" data-oc="r" type="button">📋 מה נדרש כדי לקבל את הסיוע?<span class="req-arrow">▾</span></button><div class="req-panel">זו מערכת התנדבותית לתרומת דם (לא בקשת סיוע לחולה) - להצטרפות כתורם: טל' 02-6433001 או אתר zichron.org.</div></div>
 </div>
 </section>
 </main>
