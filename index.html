@@ -5673,7 +5673,7 @@ if(fnd){var who='';fnd.addEventListener('click',function(e){var b=e.target.close
 <div class="tabview" id="tab-about" data-ly-view="about" hidden>
 <section id="about" class="alt-bg"><div class="stmt stmt-sol stmt-about"><div class="wrap"><h2 class="stmt-word">אודות</h2><span class="stmt-bar" aria-hidden="true"></span><p class="stmt-line">אנחנו מכירים את הדרך מקרוב, ורוצים להפוך אותה לעוד יותר קלה.</p></div><a class="stmt-cue" href="#aboutc" aria-label="להמשך"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a></div>
 <div class="wrap center" id="aboutc">
-<h2>לב יעקב — סיוע מעשי למיצוי זכויות, ליווי מטופלי סרטן, לאורך כל הדרך, גם בחזרה לשגרה</h2>
+<h2 class="ab-h"><span>לב יעקב: ליווי אישי</span> <span>וסיוע מעשי לחולי סרטן</span></h2>
 <p class="lead">עמותה מבוססת מחקר, שפונה ביוזמתה לכל מטופל סרטן ועושה במקומו את הדרך אל מלוא ההטבות והזכויות המגיעות לו — מהמדינה וגם מעשרות העמותות הקיימות.</p>
 <p class="lead" style="margin-top:14px">המטופל לא צריך לדעת מה מגיע לו כדי לקבל את מה שמגיע לו: את התהליך עצמו אנחנו עושים בשבילו, במקומו. אצלנו יש מישהו אחד שמכיר אותו, זוכר אותו ונמצא שם עבורו — ללא עלות וללא התחייבות.</p>
 </div></section>
@@ -6707,14 +6707,7 @@ try{
  function addRead(host,getText,where){ var b=tb('הקראה','🔊'); b.setAttribute('aria-pressed','false');
    b.addEventListener('click',function(ev){ if(ev){ev.preventDefault();ev.stopPropagation();} if(!syn){toast('הדפדפן הזה לא תומך בהקראה');return;} if(b.classList.contains('on')){syn.cancel();b.classList.remove('on');b.setAttribute('aria-pressed','false');return} syn.cancel(); function go(){ var v=heVoice(); if(!v){toast('אין בדפדפן הזה קול בעברית להקראה. בכרום באנדרואיד, או במחשב שמותקן בו קול עברי, זה עובד.',4200);return;} var txt=String(getText()||'').replace(/\s+/g,' ').trim(); if(!txt) return; var parts=txt.match(/[^.!?]{1,220}[.!?]*|.{1,220}/g)||[txt]; b.classList.add('on');b.setAttribute('aria-pressed','true'); function done(){b.classList.remove('on');b.setAttribute('aria-pressed','false')} parts.forEach(function(p,k){ var u=new SpeechSynthesisUtterance(p); u.lang='he-IL'; u.voice=v; u.rate=.95; u.onend=function(){ if(k===parts.length-1) done(); }; u.onerror=function(){ done(); }; setTimeout(function(){syn.speak(u)},80); }); } if(syn.getVoices().length) go(); else { var once=false; var f=function(){ if(once) return; once=true; go(); }; if(syn.addEventListener) syn.addEventListener('voiceschanged',f); setTimeout(f,700); } });
    (where||host).appendChild(b); return b; }
- /* 76 + 78 + 93. FAQ: read aloud, copy a link to the question, share */
- [].forEach.call(document.querySelectorAll('#faqc .qa'),function(q){
-   var a=q.querySelector('.qa-a'), btn=q.querySelector('.qa-q'); if(!a||!btn) return;
-   var w=document.createElement('div'); w.className='ly10-tools'; a.appendChild(w);
-   if(syn) addRead(a,function(){return btn.textContent+'. '+[].map.call(a.querySelectorAll('p'),function(p){return p.textContent}).join(' ')},w);
-   var c=tb('העתקת קישור','🔗'); c.addEventListener('click',function(){ var u=PAGE+'#'+a.id; (navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(function(){toast('הקישור לשאלה הועתק')},function(){toast('לא הצלחנו להעתיק. הקישור: '+u,5000)}) }); w.appendChild(c);
-   var s=wa(btn.textContent+'\n'+PAGE+'#'+a.id); s.innerHTML='<span aria-hidden="true">💬</span>שליחה בוואטסאפ'; w.appendChild(s);
- });
+ /* (31.12) removed at the user's request: read aloud, copy link, WhatsApp and mail buttons in every FAQ answer */
  /* open a question from the link */
  function openFromHash(){ var h=location.hash.slice(1); if(!/^qa\d+$/.test(h)) return; var a=document.getElementById(h); if(!a) return; var b=document.querySelector('[aria-controls="'+h+'"]');
    try{ if(window.lyTabs) window.lyTabs.show('faq') }catch(e){} setTimeout(function(){ if(b&&b.getAttribute('aria-expanded')!=='true') b.click(); (b||a).scrollIntoView({block:'center'}); },350); }
@@ -7820,9 +7813,19 @@ document.addEventListener('click',function(){setTimeout(run,350)},true);
 }catch(err){console.error('lyp-menu',err)}}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
 /* תמונה אחת עדינה בראש כל לשונית, כמו באתרי עמותות מובילים */
-(function(){function add(){var P={benefits:['m/h-chairs.jpg','חדר שקט עם שתי כורסאות ליד חלון'],research:['m/r-research1.jpg','חדר מחקר עם קיר של מסכי גרפים'],faq:['m/h-path.jpg','שביל בין עצים באור בוקר']};
- Object.keys(P).forEach(function(t){var sec=document.getElementById('tab-'+t);if(!sec||sec.querySelector('.p-tabpic'))return;var st=sec.querySelector('.stmt');var f=document.createElement('figure');f.className='p-tabpic';var im=document.createElement('img');im.src=P[t][0];im.alt=P[t][1];im.loading='lazy';f.appendChild(im);
-  if(st&&st.parentNode)st.parentNode.insertBefore(f,st.nextSibling);else sec.insertBefore(f,sec.firstChild)})}
+(function(){var P={benefits:['h-chairs',[1080,1600],'חדר שקט עם שתי כורסאות ליד חלון','data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAQBQCdASogABIAPtFYpEuoJSOhsAgBABoJYwCkgBRo5MTLNjK94bmky4mn+iD0LzFwAOFGKB54CeRY7bdSrQB6anJfWauAAL8f3uhf7p9LhmcZV/X4N/FwvQbujHWd+HVmDFUhqavB9ThDBi9+FFrlULuQ4/5YlUyOp5XXatoqrvhmRRlo2xhALCpWWd9LyYcaF8/ir5JHkiGPIf8J58sg9/ie3I0CA1ncOJjq4X7ewKZRd5Y7tdw8UUfl2K7vOppkRE5oAAA='],research:['r-research1',[1080,1251],'חדר מחקר עם קיר של מסכי גרפים','data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAAAQBgCdASogABIAPtFapE0oJSMiMBgIAQAaCWIAnTKEe0rAcWBugACbXz8cgvuADi3VF9gO6iO5N9AA/vFTUXUKDSAGcNtmpm2VR9ryd5QW0XzDX0ch2YtzGC4z3jodFfwVVpd2/vMJckeIpFEe9HDavJEdOYxTSVedtnNO2lUKJUIzoo1OiK3x3C0y9ba5olrXoYKdNraV8DvUr4HbTLJlq10G4nwhUhN4/6ufBfMHsyi71gAAAA=='],faq:['h-path',[1080,1600],'שביל בין עצים באור בוקר','data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBQCdASogABIAPtFWo0uoJKMhsAgBABoJQBWABHn6ylJgoYe6pPpg6I2xZul8ayGsJwAA/sKBsOfMjehscblGt+q5ogh9wOEyzhzBLmwb46G+Hf2LsXiUwdnGKlis8KHNAK1fdFY8r/t1WHldWpwxVyD8e6WX9DXn3qK5H74mi8z1beyVh0v5z+B9vvBeP0JGwO9Umh6/gzOkJZCqSc7aNtSnCwudt5OTUKtfuth4+DsVTDErbplHfii7BDosskG2AAAA']},im={},done={};
+ function add(){Object.keys(P).forEach(function(t){var sec=document.getElementById('tab-'+t);if(!sec||sec.querySelector('.p-tabpic'))return;var st=sec.querySelector('.stmt');var f=document.createElement('figure');f.className='p-tabpic';var g=document.createElement('img');g.alt=P[t][2];g.decoding='async';g.style.cssText='color:transparent;background:url('+P[t][3]+') center/cover no-repeat';im[t]=g;f.appendChild(g);
+  if(st&&st.parentNode)st.parentNode.insertBefore(f,st.nextSibling);else sec.insertBefore(f,sec.firstChild)});
+  var c=window.lyTabs&&window.lyTabs.cur();if(im[c])load(c);
+  if(document.readyState==='complete')soon();else{window.addEventListener('load',soon);setTimeout(soon,6000)}}
+ /* כל תמונה נטענת פעם אחת: ברקע אחרי דף הבית, או מיד כשנוגעים בלשונית */
+ function load(t,low){var g=im[t];if(!g)return null;if(!done[t]){done[t]=1;if(low)try{g.fetchPriority='low'}catch(e){}var b='m/'+P[t][0]+'-',w=P[t][1];g.sizes='(min-width:1120px) 1072px, calc(100vw - 48px)';g.srcset=b+w[0]+'.webp '+w[0]+'w, '+b+w[1]+'.webp '+w[1]+'w';g.src=b+w[1]+'.webp'}else if(!low)try{g.fetchPriority='high'}catch(e){}return g}
+ var started=0;function soon(){if(started)return;started=1;var n=navigator.connection;if(n&&(n.saveData||/2g/.test(n.effectiveType||'')))return;var q=['benefits','research','faq'];
+  function next(){var t=q.shift();if(!t){var d=new Image();try{d.fetchPriority='low'}catch(e){}d.src='m/r-donate1-1251.webp';return}var g=load(t,1);if(!g||(g.complete&&g.naturalWidth)){next();return}var o=0;function go(){if(!o){o=1;if(g.decode)g.decode().catch(function(){});next()}}g.addEventListener('load',go);g.addEventListener('error',go)}
+  setTimeout(function(){if(window.requestIdleCallback)requestIdleCallback(next,{timeout:1500});else next()},300)}
+ function hint(e){var a=e.target&&e.target.closest&&e.target.closest('[data-ly-tab]');if(a)load(a.getAttribute('data-ly-tab'))}
+ ['pointerover','touchstart','focusin'].forEach(function(n){document.addEventListener(n,hint,{passive:true})});
+ document.addEventListener('lytab',function(e){load(e.detail&&e.detail.tab)});
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',add);else add()})();
 </script>
 <script id="el15-js">/* 15.12: ההערות של אלירן. מסדר מחדש את העמוד בלי לשבור את הפונקציות הקיימות */
@@ -8185,7 +8188,7 @@ html body #ideac .role .el-ri svg:not(#_){width:36px!important;height:36px!impor
 html body #ideac .role>*:not(.el-ri):not(#_){margin-inline:22px!important}
 html body #ideac .role h3:not(#_){font-size:24px!important}
 /* donate page photo */
-html body #donate .donate:not(#_)::before{content:"";display:block;height:clamp(170px,20vw,260px);margin:-6px -6px 22px;border-radius:18px;background:url(m/r-donate1.jpg) center 72%/cover no-repeat}
+html body #donate .donate:not(#_)::before{content:"";display:block;height:clamp(170px,20vw,260px);margin:-6px -6px 22px;border-radius:18px;background:url(m/r-donate1-1251.webp) center 72%/cover no-repeat}
 
 @media (max-width:700px){html body header.top:not(#_){display:block!important}
 html body .pv-cta .pv-b1:not(#_){background:#9c6b43!important;color:#fff!important;-webkit-text-fill-color:#fff!important}}
@@ -8450,4 +8453,15 @@ html body .pv-bar .pv-nav a:not(#_):not(#__):not(#___){font-size:19px!important;
 @media(max-width:1180px){html body .pv-bar .pv-nav a:not(#_):not(#__):not(#___){font-size:17px!important}}
 html body #contact .leave :is(p,small,.note,.fine):not(#_):not(#__):not(#___){color:#4a3b20!important}
 html body #contact .leave a:not(#_):not(#__):not(#___){color:#1d3350!important}
+/* (31.12) research: text and expand buttons on one line in every card */
+html body #proof :is(.ev-take,.shout-detail,.quote-strip) p:not(#_),html body #gaps .gap-body p:not(#_){margin-inline:0!important}
+html body #proof .ev-take:not(.ev-quote):not(#_){row-gap:0}
+html body #proof .ev-take:not(.ev-quote) .ev-take-body:not(#_){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;column-gap:28px}
+html body #proof .ev-take:not(.ev-quote) .ev-take-text:not(#_){max-width:none;margin:0!important}
+html body #proof .ev-take:not(.ev-quote) .ev-take-actions:not(#_){margin:0}
+html body #proof .ev-take .shout-toggle:not(#_){min-width:128px;justify-content:center;white-space:nowrap}
+@media(max-width:760px){html body #proof .ev-take:not(.ev-quote) .ev-take-body:not(#_){flex:1 1 100%;min-width:0;display:block;margin-top:12px}
+html body #proof .ev-take:not(.ev-quote) .ev-take-actions:not(#_){margin-top:14px}}
+html body #aboutc h2.ab-h:not(#_){text-wrap:balance}
+html body #aboutc h2.ab-h span:not(#_){display:inline-block}
 </style></body></html>
