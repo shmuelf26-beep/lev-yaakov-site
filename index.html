@@ -6977,16 +6977,7 @@ document.addEventListener('click',function(e){ var im=e.target.closest&&e.target
   var o=document.createElement('div'); o.className='ly12-ov ly13-lb on'; o.setAttribute('role','dialog'); o.setAttribute('aria-label',im.alt||'תמונה');
   o.innerHTML='<img alt="'+esc(im.alt||'')+'" src="'+im.src+'">'; o.addEventListener('click',function(){o.remove()}); document.body.appendChild(o); });
 
-/* ===== memorial: reading mode, chapter by chapter ===== */
-try{ var story=document.getElementById('mem-story'); if(story){ var chs=[].slice.call(story.querySelectorAll('.mem-ch'));
- var rb=document.createElement('button'); rb.type='button'; rb.className='ly13-btn g ly13-readbtn'; rb.innerHTML='📖 לקרוא את הסיפור כמו ספר'; story.parentNode.insertBefore(rb,story);
- rb.addEventListener('click',function(){ var i=0; var o=dlg('ly13-read','הסיפור של יעקב','<div class="ly13-page"></div>','<div class="ly13-nav"><button type="button" class="ly13-btn s" data-p>→ הקודם</button><div class="ly13-dots">'+chs.map(function(){return '<i></i>'}).join('')+'</div><button type="button" class="ly13-btn" data-n>הבא ←</button></div>');
-   var pg=o.querySelector('.ly13-page'), dots=o.querySelectorAll('.ly13-dots i'), pb=o.querySelector('[data-p]'), nb=o.querySelector('[data-n]');
-   function show(k){ i=Math.max(0,Math.min(chs.length-1,k)); var c=chs[i].cloneNode(true); c.className=''; [].forEach.call(c.querySelectorAll('img'),function(m){m.removeAttribute('loading')}); pg.innerHTML=''; pg.appendChild(c); pg.parentNode.scrollTop=0;
-     [].forEach.call(dots,function(d,j){d.classList.toggle('on',j===i)}); pb.disabled=i===0; nb.textContent=i===chs.length-1?'סיום':'הבא ←'; }
-   pb.addEventListener('click',function(){show(i-1)}); nb.addEventListener('click',function(){ if(i===chs.length-1) o._close(); else show(i+1); });
-   o.addEventListener('keydown',function(e){ if(e.key==='ArrowLeft') show(i+1); if(e.key==='ArrowRight') show(i-1); });
-   show(0); }); } }catch(e){}
+/* (31.12) removed at the user's request: reading Yaakov's story like a book. The full story stays in #mem-story */
 
 /* ===== compare two organisations ===== */
 window.ly13compare=function(list){ var cards={}; [].forEach.call(document.querySelectorAll('.category .org-card'),function(c){var n=c.querySelector('.org-name'); if(!n) return; var k=n.cloneNode(true),x=k.querySelector('.ly11-ic'); if(x)x.remove(); cards[k.textContent.trim()]=c;});
@@ -7075,7 +7066,7 @@ function chat(){ var qs=[].map.call(document.querySelectorAll('#faqc .qa'),funct
   o.querySelector('.ly13-chatin button').addEventListener('click',ask); inp.addEventListener('keydown',function(e){if(e.key==='Enter')ask()});
   box.addEventListener('click',function(e){ var a=e.target.closest('a[data-close]'); if(a){ e.preventDefault(); o._close(); location.hash=a.getAttribute('href'); } });
   setTimeout(function(){inp.focus()},80); }
-function whatsNew(){ dlg('','מה חדש באתר','<ul style="line-height:2">'+['חיפוש בכל האתר (גם ב-Ctrl+K)','התיק שלי: עמותות ששמרתם, תחומים מהבדיקה והערות','לב לשמירת עמותות במועדפים, והשוואה בין שתיים','הכירו עמותה אקראית, מיון א-ב ותצוגת רשימה','חיפוש בקול ובשאלות הנפוצות','הקראה בקול של העמוד ושל כל תשובה','מצב לילה ומצב ממוקד','הסיפור של יעקב במצב קריאה, ותמונות במסך מלא','כל ממצאי המחקר בגרף אחד','יומן שבועי, כרטיס ברכה, הפסקת נשימה וצלילים מרגיעים','שאלו את האתר: תשובות מתוך השאלות הנפוצות','חזרה למקום שבו עצרתם'].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'); }
+function whatsNew(){ dlg('','מה חדש באתר','<ul style="line-height:2">'+['חיפוש בכל האתר (גם ב-Ctrl+K)','התיק שלי: עמותות ששמרתם, תחומים מהבדיקה והערות','לב לשמירת עמותות במועדפים, והשוואה בין שתיים','הכירו עמותה אקראית, מיון א-ב ותצוגת רשימה','חיפוש בקול ובשאלות הנפוצות','הקראה בקול של העמוד','מצב לילה ומצב ממוקד','תמונות במסך מלא','כל ממצאי המחקר בגרף אחד','יומן שבועי, כרטיס ברכה, הפסקת נשימה וצלילים מרגיעים','שאלו את האתר: תשובות מתוך השאלות הנפוצות','חזרה למקום שבו עצרתם'].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>'); }
 function report(){ var o=dlg('','דיווח על טעות או הערה','<p>ראיתם משהו לא מדויק? כתבו לנו, וההודעה תישלח בוואטסאפ.</p><textarea rows="4" style="width:100%;box-sizing:border-box" placeholder="מה ראיתם, ואיפה?"></textarea>','<div class="ly12-acts"><a class="g" target="_blank" rel="noopener noreferrer" href="#">💬 שליחה</a></div>');
   var ta=o.querySelector('textarea'), a=o.querySelector('.ly12-acts a'); function u(){a.href='https://wa.me/'+WA+'?text='+encodeURIComponent('הערה על האתר (לשונית: '+curTab()+'):\n'+ta.value.trim())} ta.addEventListener('input',u); u(); }
 
