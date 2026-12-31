@@ -4010,7 +4010,7 @@ function show(src,poster,t,p,acts){last=document.activeElement;v.src=src;v.poste
 function close(){try{var fe=document.fullscreenElement||document.webkitFullscreenElement;if(fe){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}}catch(e){}m.classList.remove('nxm-film');v.pause();v.removeAttribute('src');v.load();m.hidden=true;document.body.style.overflow='';if(last&&last.focus)last.focus()}
 function link(href,txt,cls){var a=document.createElement('a');a.href=href;a.textContent=txt;a.className=cls;a.addEventListener('click',function(){close()});return a}
 function openScene(c){show('m/scene-'+c.id+'.mp4','m/cube-'+c.id+'.jpg',c.t,c.p,[link(c.go,'לעמותות בנושא: '+c.gt+' ←','nxm-go'),link('#contact','לדבר עם הרכזת','nxm-sec')])}
-document.getElementById('nxf-full').addEventListener('click',function(){show(window.matchMedia&&matchMedia('(max-width:820px)').matches?'m/film-light.mp4':'m/film.mp4','m/film-poster.jpg','הסרט של לב יעקב','שתי דקות על מה שרכזת ליווי עושה בשביל משפחה בתקופת הטיפולים.',[link('#contact','לדבר עם הרכזת','nxm-go'),link('#finder','מה מתאים לנו?','nxm-sec')])});
+document.getElementById('nxf-full').addEventListener('click',function(){show('m/film-v37.mp4','m/film-poster.jpg','הסרט של לב יעקב','שתי דקות על מה שרכזת ליווי עושה בשביל משפחה בתקופת הטיפולים.',[link('#contact','לדבר עם הרכזת','nxm-go'),link('#finder','מה מתאים לנו?','nxm-sec')])});
 m.addEventListener('click',function(e){if(e.target===m||e.target.closest('.nxm-x'))close()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});
 })();
