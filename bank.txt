@@ -9,7 +9,7 @@
 150910
  IBAN ופרטים להעברה מחו״ל 
 IBAN
-IL6101274800000000150910 
+IL610127480000000150910
 Beneficiary
 Lev Yaakov – Practical Assistance and Personal Guidance for Rights Realization
 Bank
